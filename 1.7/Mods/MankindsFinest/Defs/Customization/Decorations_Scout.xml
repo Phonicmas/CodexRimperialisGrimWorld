@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- The gear GrimWorld drew on its three pauldron models, cut out piece by piece so the pauldrons can be part of the armor.
+         Each piece only has art for the facings listed in defaultShowRotation; the others are empty textures. -->
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutBeltPouch</defName>
+        <label>Scout belt pouch</label>
+        <description>A leather pouch on the right hip, holding spare magazines and field rations.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutBeltPouch_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutBeltPouch</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <defaultShowRotation>
+            <li>South</li>
+            <li>East</li>
+            <li>North</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Pouches</decorationType>
+        <incompatibleDecorations>
+            <li>BEWH_Deco_ScoutHipBladeRight</li>
+        </incompatibleDecorations>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutHipBladeRight</defName>
+        <label>Scout belt pouch and blade</label>
+        <description>A leather pouch on the right hip with a combat blade sheathed alongside it.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutHipBladeRight_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutHipBladeRight</drawnTextureIconPath>
+        <sortOrder>2</sortOrder>
+        <defaultShowRotation>
+            <li>South</li>
+            <li>East</li>
+            <li>North</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Pouches</decorationType>
+        <incompatibleDecorations>
+            <li>BEWH_Deco_ScoutBeltPouch</li>
+        </incompatibleDecorations>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutHipBladeLeft</defName>
+        <label>Scout hip blade</label>
+        <description>A small pouch and a sheathed combat blade worn on the left hip, within easy reach.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutHipBladeLeft_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutHipBladeLeft</drawnTextureIconPath>
+        <sortOrder>3</sortOrder>
+        <defaultShowRotation>
+            <li>South</li>
+            <li>West</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Pouches</decorationType>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutChestPouches</defName>
+        <label>Scout chest pouches</label>
+        <description>Two stacked pouches strapped below the left pauldron.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutChestPouches_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutChestPouches</drawnTextureIconPath>
+        <sortOrder>4</sortOrder>
+        <defaultShowRotation>
+            <li>South</li>
+            <li>West</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Pouches</decorationType>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutAuspex</defName>
+        <label>Scout auspex</label>
+        <description>A hand auspex clipped below the right pauldron, for Scouts ranging far ahead of the battle line.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutAuspex_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutAuspex</drawnTextureIconPath>
+        <sortOrder>5</sortOrder>
+        <defaultShowRotation>
+            <li>South</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Trinkets</decorationType>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutFragGrenades</defName>
+        <label>Scout frag grenades</label>
+        <description>A pair of frag grenades hung at the back of the belt.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutFragGrenades_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutFragGrenades</drawnTextureIconPath>
+        <sortOrder>6</sortOrder>
+        <defaultShowRotation>
+            <li>North</li>
+            <li>East</li>
+            <li>West</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Grenades</decorationType>
+        <incompatibleDecorations>
+            <li>BEWH_Deco_ScoutRearBladeGrenade</li>
+            <li>BEWH_Deco_ScoutRearPouch</li>
+        </incompatibleDecorations>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutRearBlade</defName>
+        <label>Scout rear blade</label>
+        <description>A combat blade sheathed at the back of the belt.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutRearBlade_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutRearBlade</drawnTextureIconPath>
+        <sortOrder>7</sortOrder>
+        <!-- The east texture is a copy of the west one (GrimWorld drew none); it still needs placing in game -->
+        <defaultShowRotation>
+            <li>North</li>
+            <li>East</li>
+            <li>West</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Trinkets</decorationType>
+        <incompatibleDecorations>
+            <li>BEWH_Deco_ScoutRearBladeGrenade</li>
+            <li>BEWH_Deco_ScoutRearPouch</li>
+        </incompatibleDecorations>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutRearBladeGrenade</defName>
+        <label>Scout rear blade and grenade</label>
+        <description>A combat blade and a single frag grenade slung together at the back of the belt.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutRearBladeGrenade_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutRearBladeGrenade</drawnTextureIconPath>
+        <sortOrder>8</sortOrder>
+        <defaultShowRotation>
+            <li>North</li>
+            <li>East</li>
+            <li>West</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Trinkets</decorationType>
+        <incompatibleDecorations>
+            <li>BEWH_Deco_ScoutRearBlade</li>
+            <li>BEWH_Deco_ScoutFragGrenades</li>
+            <li>BEWH_Deco_ScoutRearPouch</li>
+        </incompatibleDecorations>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutRearPouch</defName>
+        <label>Scout rear pouch and grenade</label>
+        <description>A small pouch and a frag grenade worn at the back of the belt.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutRearPouch_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutRearPouch</drawnTextureIconPath>
+        <sortOrder>9</sortOrder>
+        <defaultShowRotation>
+            <li>North</li>
+            <li>East</li>
+            <li>West</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>76</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>76</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>76</layer>
+            </dataEast>
+            <dataWest>
+                <layer>76</layer>
+            </dataWest>
+        </drawData>
+        <flipable>true</flipable>
+        <shaderType>Cutout</shaderType>
+        <decorationType>BEWH_DecoCategory_Pouches</decorationType>
+        <incompatibleDecorations>
+            <li>BEWH_Deco_ScoutRearBlade</li>
+            <li>BEWH_Deco_ScoutFragGrenades</li>
+            <li>BEWH_Deco_ScoutRearBladeGrenade</li>
+        </incompatibleDecorations>
+    </Core40k.ExtraDecorationDef>
+
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutCape</defName>
+        <label>Scout cape</label>
+        <description>A cape designed to work with Space Marine Scout armor. It provides no protection, but it breaks up the wearer's silhouette.\n\nMake no mistake - a Scout Marine is as strong as any other Space Marine. It is only their experience that is lacking, and that shall surely be corrected swiftly.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutCape_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutCape</drawnTextureIconPath>
+        <sortOrder>2.14</sortOrder>
+        <defaultShowRotation>
+            <li>North</li>
+            <li>South</li>
+            <li>West</li>
+            <li>East</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <!-- From the front the cape hangs behind the body; from behind it covers everything.
+             Offsets as in GrimWorld: lowered from the side only. -->
+        <drawData>
+            <dataNorth>
+                <layer>94</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>-1</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>72</layer>
+                <offset>(0,0,-0.2)</offset>
+            </dataEast>
+            <dataWest>
+                <layer>72</layer>
+                <offset>(0,0,-0.2)</offset>
+            </dataWest>
+        </drawData>
+        <shaderType>Cutout</shaderType>
+        <availablePresets>
+            <li>BEWH_DecoPaletteFabricBeige</li>
+            <li>BEWH_DecoPaletteGreen</li>
+            <li>BEWH_DecoPaletteLeatherBrown</li>
+            <li>BEWH_DecoPaletteLeatherGrey</li>
+            <li>BEWH_DecoPaletteIFBlack</li>
+        </availablePresets>
+        <hasParentColourPaletteOption>true</hasParentColourPaletteOption>
+        <colourable>true</colourable>
+        <defaultColour>(92,98,74)</defaultColour>
+        <decorationType>BEWH_DecoCategory_Fabrics</decorationType>
+    </Core40k.ExtraDecorationDef>
+
+    <!-- Worn over the headset: the face opening is see-through, so the visor of the chosen headset form shows from the front.
+         From behind it sits above the cape (94). -->
+    <Core40k.ExtraDecorationDef>
+        <defName>BEWH_Deco_ScoutHood</defName>
+        <label>Scout hood</label>
+        <description>A camouflage hood drawn over the Scout's headset, hiding the outline of the head.</description>
+        <iconPath>Things/Decorations/Scout/BEWH_Deco_ScoutHood_icon</iconPath>
+        <drawnTextureIconPath>Things/Decorations/Scout/BEWH_Deco_ScoutHood</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <defaultShowRotation>
+            <li>North</li>
+            <li>South</li>
+            <li>West</li>
+            <li>East</li>
+        </defaultShowRotation>
+        <appliesTo>
+            <li>BEWH_ScoutHelmet</li>
+        </appliesTo>
+        <drawData>
+            <dataNorth>
+                <layer>96</layer>
+            </dataNorth>
+            <dataSouth>
+                <layer>80</layer>
+            </dataSouth>
+            <dataEast>
+                <layer>80</layer>
+            </dataEast>
+            <dataWest>
+                <layer>80</layer>
+            </dataWest>
+        </drawData>
+        <drawInHeadSpace>true</drawInHeadSpace>
+        <shaderType>BEWH_CutoutThreeColor</shaderType>
+        <colourable>true</colourable>
+        <colorAmount>3</colorAmount>
+        <defaultColour>(92,98,74)</defaultColour>
+        <defaultColourTwo>(70,70,70)</defaultColourTwo>
+        <defaultColourThree>(92,98,74)</defaultColourThree>
+        <hasParentColourPaletteOption>true</hasParentColourPaletteOption>
+        <decorationType>BEWH_DecoCategory_Fabrics</decorationType>
+    </Core40k.ExtraDecorationDef>
+
+</Defs>

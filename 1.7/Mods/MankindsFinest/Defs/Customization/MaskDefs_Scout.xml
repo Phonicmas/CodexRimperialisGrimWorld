@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <Core40k.MaskDef>
+        <defName>BEWH_ScoutArmorHalvedMask</defName>
+        <label>Halved</label>
+        <description>Halved armor paint pattern.</description>
+        <maskPath>Things/Armor/Scout/Masks/Halved/BEWH_Scout_HalvedBody</maskPath>
+        <appliesToKind>Thing</appliesToKind>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <shaderType>BEWH_CutoutThreeColor</shaderType>
+        <colorAmount>3</colorAmount>
+        <sortOrder>1</sortOrder>
+    </Core40k.MaskDef>
+
+    <Core40k.MaskDef>
+        <defName>BEWH_ScoutArmorQuarteredMask</defName>
+        <label>Quartered</label>
+        <description>Quartered armor paint pattern.</description>
+        <maskPath>Things/Armor/Scout/Masks/Quartered/BEWH_Scout_QuarteredBody</maskPath>
+        <appliesToKind>Thing</appliesToKind>
+        <appliesTo>
+            <li>BEWH_ScoutArmor</li>
+        </appliesTo>
+        <shaderType>BEWH_CutoutThreeColor</shaderType>
+        <colorAmount>3</colorAmount>
+        <sortOrder>2</sortOrder>
+    </Core40k.MaskDef>
+
+</Defs>

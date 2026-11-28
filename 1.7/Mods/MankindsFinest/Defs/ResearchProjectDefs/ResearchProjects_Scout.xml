@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ResearchProjectDef>
+        <defName>BEWH_ScoutCarapace</defName>
+        <label>Scout carapace</label>
+        <description>Learn to fit the carapace plate and wargear of the 10th Company. Unlocks Scout carapace armor and headsets, with their gear, cape, hood and paint patterns.</description>
+        <techLevel>Spacer</techLevel>
+        <tab>BEWH_CodexRimperialisTab</tab>
+        <baseCost>3000</baseCost>
+        <!-- After Thunder Warrior armor (Mk I). Mk VII needs Mk I and cataphract armor, so this never comes later than Mk VII. -->
+        <prerequisites>
+            <li>BEWH_PowerArmorMkI</li>
+        </prerequisites>
+        <requiredResearchBuilding>HiTechResearchBench</requiredResearchBuilding>
+        <requiredResearchFacilities>
+            <li>BEWH_Cogitator</li>
+        </requiredResearchFacilities>
+        <researchViewX>9</researchViewX>
+        <researchViewY>3</researchViewY>
+    </ResearchProjectDef>
+
+</Defs>

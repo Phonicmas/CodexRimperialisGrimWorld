@@ -347,16 +347,149 @@
                 </value>
             </li>
 
+            <!-- BEWH_ScoutArmor: Plasteel x80 (Metallic) -->
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/costList</xpath>
+                <value>
+                    <costList Inherit="False">
+                        <ComponentIndustrial>6</ComponentIndustrial>
+                        <Steel>60</Steel>
+                    </costList>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]</xpath>
+                <value>
+                    <stuffCategories>
+                        <li>Metallic</li>
+                    </stuffCategories>
+                    <costStuffCount>80</costStuffCount>
+                    <defaultStuff>Plasteel</defaultStuff>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/recipeMaker</xpath>
+                <value>
+                    <defaultIngredientFilter Inherit="False">
+                        <thingDefs>
+                            <li>Plasteel</li>
+                        </thingDefs>
+                    </defaultIngredientFilter>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/statBases/MaxHitPoints</xpath>
+                <value>
+                    <MaxHitPoints>893</MaxHitPoints>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/statBases/WorkToMake</xpath>
+                <value>
+                    <WorkToMake>18182</WorkToMake>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/statBases/ArmorRating_Sharp</xpath>
+                <value>
+                    <ArmorRating_Sharp>0.134</ArmorRating_Sharp>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/statBases/ArmorRating_Blunt</xpath>
+                <value>
+                    <ArmorRating_Blunt>0.002</ArmorRating_Blunt>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/statBases/ArmorRating_Heat</xpath>
+                <value>
+                    <ArmorRating_Heat>0.106</ArmorRating_Heat>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutArmor"]/statBases</xpath>
+                <value>
+                    <StuffEffectMultiplierArmor>0.76</StuffEffectMultiplierArmor>
+                </value>
+            </li>
+
+            <!-- BEWH_ScoutHelmet: Plasteel x20 (Metallic) -->
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/costList</xpath>
+                <value>
+                    <costList Inherit="False">
+                        <ComponentIndustrial>2</ComponentIndustrial>
+                    </costList>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]</xpath>
+                <value>
+                    <stuffCategories>
+                        <li>Metallic</li>
+                    </stuffCategories>
+                    <costStuffCount>20</costStuffCount>
+                    <defaultStuff>Plasteel</defaultStuff>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/recipeMaker</xpath>
+                <value>
+                    <defaultIngredientFilter Inherit="False">
+                        <thingDefs>
+                            <li>Plasteel</li>
+                        </thingDefs>
+                    </defaultIngredientFilter>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/statBases/MaxHitPoints</xpath>
+                <value>
+                    <MaxHitPoints>536</MaxHitPoints>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/statBases/WorkToMake</xpath>
+                <value>
+                    <WorkToMake>6364</WorkToMake>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/statBases/ArmorRating_Sharp</xpath>
+                <value>
+                    <ArmorRating_Sharp>0.073</ArmorRating_Sharp>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/statBases/ArmorRating_Blunt</xpath>
+                <value>
+                    <ArmorRating_Blunt>0</ArmorRating_Blunt>
+                </value>
+            </li>
+            <li Class="PatchOperationReplace">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/statBases/ArmorRating_Heat</xpath>
+                <value>
+                    <ArmorRating_Heat>0.042</ArmorRating_Heat>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_ScoutHelmet"]/statBases</xpath>
+                <value>
+                    <StuffEffectMultiplierArmor>0.55</StuffEffectMultiplierArmor>
+                </value>
+            </li>
+
             <!-- Keep the original texture colours; generated pawns get the default material -->
             <li Class="PatchOperationAdd">
                 <success>Always</success>
-                <xpath>Defs/ThingDef[(defName="BEWH_AstartesCombatShield" or defName="BEWH_AstartesStormShield" or defName="BEWH_AstartesPrimarisShield" or defName="BEWH_TerminatorArmor" or defName="BEWH_TerminatorHelmet") and not(modExtensions)]</xpath>
+                <xpath>Defs/ThingDef[(defName="BEWH_AstartesCombatShield" or defName="BEWH_AstartesStormShield" or defName="BEWH_AstartesPrimarisShield" or defName="BEWH_TerminatorArmor" or defName="BEWH_TerminatorHelmet" or defName="BEWH_ScoutArmor" or defName="BEWH_ScoutHelmet") and not(modExtensions)]</xpath>
                 <value>
                     <modExtensions />
                 </value>
             </li>
             <li Class="PatchOperationAdd">
-                <xpath>Defs/ThingDef[defName="BEWH_AstartesCombatShield" or defName="BEWH_AstartesStormShield" or defName="BEWH_AstartesPrimarisShield" or defName="BEWH_TerminatorArmor" or defName="BEWH_TerminatorHelmet"]/modExtensions</xpath>
+                <xpath>Defs/ThingDef[defName="BEWH_AstartesCombatShield" or defName="BEWH_AstartesStormShield" or defName="BEWH_AstartesPrimarisShield" or defName="BEWH_TerminatorArmor" or defName="BEWH_TerminatorHelmet" or defName="BEWH_ScoutArmor" or defName="BEWH_ScoutHelmet"]/modExtensions</xpath>
                 <value>
                     <li Class="Core40k.DefModExtension_IgnoreStuffColor" />
                     <li Class="Core40k.DefModExtension_FixedGenerationStuff" />

@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ScoutHelmetB</defName>
+        <label>Scout headset (targeter)</label>
+        <description>A Scout headset fitted with a twin-lens targeter over the eyes.</description>
+        <iconPath>Things/Armor/Scout/Helmet/B/BEWH_ScoutHelmetB</iconPath>
+        <drawnTextureIconPath>Things/Armor/Scout/Helmet/B/BEWH_ScoutHelmetB</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>3</colorAmount>
+        <appliesTo>
+            <li>BEWH_ScoutHelmet</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ScoutHelmetC</defName>
+        <label>Scout headset (monocle)</label>
+        <description>A Scout headset fitted with a single auspex monocle.</description>
+        <iconPath>Things/Armor/Scout/Helmet/C/BEWH_ScoutHelmetC</iconPath>
+        <drawnTextureIconPath>Things/Armor/Scout/Helmet/C/BEWH_ScoutHelmetC</drawnTextureIconPath>
+        <sortOrder>2</sortOrder>
+        <colorAmount>3</colorAmount>
+        <appliesTo>
+            <li>BEWH_ScoutHelmet</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ScoutHelmetD</defName>
+        <label>Scout headset (visor)</label>
+        <description>A Scout headset fitted with a narrow armored visor.</description>
+        <iconPath>Things/Armor/Scout/Helmet/D/BEWH_ScoutHelmetD</iconPath>
+        <drawnTextureIconPath>Things/Armor/Scout/Helmet/D/BEWH_ScoutHelmetD</drawnTextureIconPath>
+        <sortOrder>3</sortOrder>
+        <colorAmount>3</colorAmount>
+        <appliesTo>
+            <li>BEWH_ScoutHelmet</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ScoutHelmetE</defName>
+        <label>Scout headset (goggles)</label>
+        <description>A Scout headset worn with heavy goggles and a brow guard.</description>
+        <iconPath>Things/Armor/Scout/Helmet/E/BEWH_ScoutHelmetE</iconPath>
+        <drawnTextureIconPath>Things/Armor/Scout/Helmet/E/BEWH_ScoutHelmetE</drawnTextureIconPath>
+        <sortOrder>4</sortOrder>
+        <colorAmount>3</colorAmount>
+        <appliesTo>
+            <li>BEWH_ScoutHelmet</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+</Defs>

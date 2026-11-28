@@ -7,7 +7,7 @@
         <description>A simple Imperial table. Consider yourself lucky to have one, as many in the Imperium do not. \n\nEven the simple meals of the rimworlds would be considered high-class food. Lower-class Imperial citizens live on bacterial gruel, flavored algal carboslime, and the ever-present corpse-starch.</description>
         <graphicData>
             <texPath>Things/Buildings/Furniture/Table/Common/TableCommon1x1</texPath>
-            <graphicClass>Graphic_Multi</graphicClass>
+            <graphicClass>Graphic_Single</graphicClass>
             <drawSize>(2.65,2.65)</drawSize>
             <damageData>
                 <cornerTL>Damage/Corner</cornerTL>

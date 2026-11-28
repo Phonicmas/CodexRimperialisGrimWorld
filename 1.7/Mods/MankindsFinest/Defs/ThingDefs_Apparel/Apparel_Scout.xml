@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BEWH_PowerArmorBase_ChapterColour">
+        <defName>BEWH_ScoutArmor</defName>
+        <label>Scout carapace armor</label>
+        <description>An enlarged, unpowered suit of carapace armor issued to Scout Marines. While it lacks the protection and other benefits of actual Power Armor, this suit of armor is less restrictive on movement and is quieter to move, making it more suitable for reconnaissance and unconventional warfare.\n\nScout Marines are typically the newest recruits of a Space Marine chapter. The Codex Astartes dictates that the 10th Company of a chapter should consist only of Scout Marines and Vanguard Space Marines.</description>
+        <recipeMaker>
+            <researchPrerequisite>BEWH_ScoutCarapace</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Armor/Scout/BEWH_ScoutArmor</texPath>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>2500</MaxHitPoints>
+            <EquipDelay>6</EquipDelay>
+            <WorkToMake>40000</WorkToMake>
+            <MarketValue>3000</MarketValue>
+            <Mass>6</Mass>
+
+            <ArmorRating_Sharp>1.0</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.42</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.6</ArmorRating_Heat>
+
+            <Insulation_Cold>24</Insulation_Cold>
+            <Insulation_Heat>10</Insulation_Heat>
+        </statBases>
+        <!-- Unpowered carapace: none of the power armor move speed penalty -->
+        <equippedStatOffsets Inherit="False">
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+            <SlaveSuppressionOffset MayRequire="Ludeon.RimWorld.Ideology">-0.2</SlaveSuppressionOffset>
+        </equippedStatOffsets>
+        <costList>
+            <ComponentIndustrial>6</ComponentIndustrial>
+            <Plasteel>80</Plasteel>
+            <Steel>60</Steel>
+        </costList>
+        <apparel>
+            <wornGraphicPath>Things/Armor/Scout/BEWH_ScoutArmor</wornGraphicPath>
+            <drawData>
+                <dataNorth>
+                    <layer>74</layer>
+                </dataNorth>
+            </drawData>
+            <tags Inherit="False">
+                <li>BEWH_ScoutArmor</li>
+            </tags>
+            <!-- Pauldrons: part of the body texture facing south and north, drawn by this node facing east and west -->
+            <renderNodeProperties>
+                <li>
+                    <workerClass>Core40k.PawnRenderNodeWorker_AttachmentShoulderPad</workerClass>
+                    <nodeClass>Core40k.PawnRenderNode_FlagEdit</nodeClass>
+                    <texPath>Things/Armor/Scout/Shoulder/BEWH_ScoutArmor_Shoulder</texPath>
+                    <shaderTypeDef>CutoutComplex</shaderTypeDef>
+                    <parentTagDef>Body</parentTagDef>
+                    <drawData>
+                        <dataEast>
+                            <layer>75</layer>
+                        </dataEast>
+                        <dataWest>
+                            <layer>75</layer>
+                        </dataWest>
+                    </drawData>
+                    <texSeed>2</texSeed>
+                </li>
+            </renderNodeProperties>
+        </apparel>
+        <comps>
+            <li Class="Genes40k.CompProperties_ChapterColorWithShoulderDecoration" />
+            <li Class="Core40k.CompProperties_Decorative">
+                <drawRenderNodesOnGround>true</drawRenderNodesOnGround>
+            </li>
+        </comps>
+        <modExtensions>
+            <!-- The textures only exist for the Male body type -->
+            <li Class="Core40k.DefModExtension_ForcesBodyType">
+                <forcedBodyType>Male</forcedBodyType>
+            </li>
+            <li Class="Core40k.DefModExtension_TextureFlags">
+                <maskExpansions>
+                    <li>
+                        <identifier>2</identifier>
+                        <pathExpansionOnMask>_Shoulder</pathExpansionOnMask>
+                        <maskDefsWithExpansion>
+                            <li>BEWH_ScoutArmorHalvedMask</li>
+                            <li>BEWH_ScoutArmorQuarteredMask</li>
+                        </maskDefsWithExpansion>
+                    </li>
+                </maskExpansions>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_PowerArmorHelmetBase">
+        <defName>BEWH_ScoutHelmet</defName>
+        <label>Scout headset</label>
+        <description>A Space Marine Scout headset, used alongside its armor. It is reasonably protective, but its light weight is its main appeal.\n\nScout Marines are not equipped for open combat, but if they can run no further, they will strike back with the viciousness of a cornered animal and the focus of a true warrior.</description>
+        <recipeMaker>
+            <researchPrerequisite>BEWH_ScoutCarapace</researchPrerequisite>
+        </recipeMaker>
+        <graphicData>
+            <texPath>Things/Armor/Scout/Helmet/BEWH_ScoutHelmet</texPath>
+        </graphicData>
+        <statBases>
+            <MaxHitPoints>1500</MaxHitPoints>
+            <EquipDelay>2</EquipDelay>
+            <WorkToMake>14000</WorkToMake>
+            <MarketValue>900</MarketValue>
+            <Mass>0.8</Mass>
+
+            <ArmorRating_Sharp>0.7</ArmorRating_Sharp>
+            <ArmorRating_Blunt>0.3</ArmorRating_Blunt>
+            <ArmorRating_Heat>0.4</ArmorRating_Heat>
+
+            <Insulation_Cold>4</Insulation_Cold>
+            <Insulation_Heat>4</Insulation_Heat>
+        </statBases>
+        <equippedStatOffsets>
+            <ToxicEnvironmentResistance>0.5</ToxicEnvironmentResistance>
+            <AimingDelayFactor>-0.1</AimingDelayFactor>
+            <ShootingAccuracyPawn>1</ShootingAccuracyPawn>
+        </equippedStatOffsets>
+        <costList Inherit="False">
+            <ComponentIndustrial>2</ComponentIndustrial>
+            <Plasteel>20</Plasteel>
+        </costList>
+        <apparel>
+            <wornGraphicPath>Things/Armor/Scout/Helmet/BEWH_ScoutHelmet</wornGraphicPath>
+            <!-- A headset, so hair and beard stay visible -->
+            <renderSkipFlags>
+                <li>None</li>
+            </renderSkipFlags>
+            <tags Inherit="False">
+                <li>BEWH_ScoutArmor</li>
+            </tags>
+        </apparel>
+        <comps>
+            <li Class="Genes40k.CompProperties_ChapterColor" />
+            <li Class="Core40k.CompProperties_Decorative">
+                <decorativeType>Head</decorativeType>
+            </li>
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+        </comps>
+    </ThingDef>
+
+</Defs>

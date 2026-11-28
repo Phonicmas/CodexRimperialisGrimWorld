@@ -6,6 +6,8 @@
 		<li IfModActive="Ludeon.RimWorld.Royalty">1.7/Mods/Royalty</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">1.7/Mods/Ideology</li>
 		<li IfModNotActive="Ludeon.RimWorld.Ideology">1.7/Mods/NoIdeology</li>
+		<li IfModNotActive="VanillaExpanded.VFECore">1.7/Mods/StandaloneSmallTables</li>
+		<li IfModActive="Ludeon.RimWorld.Ideology" IfModNotActive="VanillaExpanded.VFECore">1.7/Mods/IdeologyNoVFE</li>
 		<li IfModActive="Ludeon.RimWorld.Royalty" IfModNotActive="Ludeon.RimWorld.Ideology">1.7/Mods/RoyaltyNoIdeology</li>
 		<li IfModActive="Phonicmas.RimDark.MankindsFinest">1.7/Mods/MankindsFinest</li>
 		<li IfModActive="Phonicmas.RimDark.SpaceMaids">1.7/Mods/SpaceMaids</li>
@@ -19,6 +21,8 @@
 		<li IfModActive="Ludeon.RimWorld.Royalty">1.7/Mods/Royalty</li>
 		<li IfModActive="Ludeon.RimWorld.Ideology">1.7/Mods/Ideology</li>
 		<li IfModNotActive="Ludeon.RimWorld.Ideology">1.7/Mods/NoIdeology</li>
+		<li IfModNotActive="VanillaExpanded.VFECore">1.7/Mods/StandaloneSmallTables</li>
+		<li IfModActive="Ludeon.RimWorld.Ideology" IfModNotActive="VanillaExpanded.VFECore">1.7/Mods/IdeologyNoVFE</li>
 		<li IfModActive="Ludeon.RimWorld.Royalty" IfModNotActive="Ludeon.RimWorld.Ideology">1.7/Mods/RoyaltyNoIdeology</li>
 		<li IfModActive="Phonicmas.RimDark.MankindsFinest">1.7/Mods/MankindsFinest</li>
 		<li IfModActive="Phonicmas.RimDark.SpaceMaids">1.7/Mods/SpaceMaids</li>

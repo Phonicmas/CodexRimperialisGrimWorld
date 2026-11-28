@@ -26,5 +26,3 @@ This mod contains textures, sounds and content adapted from the following GrimWo
 
 License: https://creativecommons.org/licenses/by-nc-sa/4.0/
 This mod is likewise released under CC BY-NC-SA 4.0. It is not affiliated with or endorsed by the GrimWorld 40,000 team.
-
-Mod preview is created by Generative AI.
