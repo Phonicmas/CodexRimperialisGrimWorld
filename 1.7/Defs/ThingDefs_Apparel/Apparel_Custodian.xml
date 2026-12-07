@@ -97,7 +97,7 @@
                 <Crafting>14</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_AuramiteForging</li>
@@ -184,7 +184,7 @@
                 <Crafting>14</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_AuramiteForging</li>
@@ -264,7 +264,7 @@ Allarus Terminators are tasked with exterminating high-value targets in the fiel
                 <Crafting>15</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_AuramiteForging</li>
@@ -354,7 +354,7 @@ The Custodians, unlike their Space Marine cousins, rarely remove their helmets, 
                 <Crafting>15</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_AuramiteForging</li>

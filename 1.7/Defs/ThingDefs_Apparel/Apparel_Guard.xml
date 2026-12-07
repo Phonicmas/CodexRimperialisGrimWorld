@@ -28,8 +28,6 @@
                 <Crafting>6</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="False">
-                <li>TableMachining</li>
-                <li>FabricationBench</li>
                 <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
         </recipeMaker>
@@ -47,8 +45,6 @@
                 <Crafting>4</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="False">
-                <li>TableMachining</li>
-                <li>FabricationBench</li>
                 <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
         </recipeMaker>
@@ -308,8 +304,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -364,8 +359,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -552,8 +546,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -606,8 +599,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -659,8 +651,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -861,8 +852,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -1006,8 +996,7 @@
                 <Crafting>6</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_MilitarumFatigues</li>
@@ -1313,8 +1302,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_ImperialAdepta</li>
@@ -1369,8 +1357,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_ImperialAdepta</li>
@@ -1421,8 +1408,7 @@
                 <Crafting>6</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_ImperialAdepta</li>
@@ -1482,8 +1468,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_ImperialAdepta</li>
@@ -1795,8 +1780,7 @@
         </graphicData>
         <recipeMaker>
             <recipeUsers Inherit="false">
-                <li>ElectricTailoringBench</li>
-                <li>HandTailoringBench</li>
+                <li>BEWH_MilitarumWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_DeathKorpsOfKrieg</li>

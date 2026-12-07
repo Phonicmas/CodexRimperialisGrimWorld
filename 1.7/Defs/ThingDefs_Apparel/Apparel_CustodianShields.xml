@@ -9,7 +9,7 @@
         <recipeMaker>
             <unfinishedThingDef>UnfinishedTechArmor</unfinishedThingDef>
             <recipeUsers Inherit="False">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
         </recipeMaker>
         <thingCategories>

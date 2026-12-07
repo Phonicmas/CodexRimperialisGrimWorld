@@ -5,6 +5,7 @@
         <label>repair station</label>
         <description>A workbench with the necessary equipment for repair and maintenance of Imperial equipment - not just mere tools, but incense, blessed oils, and other trappings of worship of the Omnissiah. Restoring a damaged weapon or piece of apparel costs a share of the materials it was made from, scaled by how badly it is damaged.\n\nThe Adeptus Mechanicus are a religious order just as much as they are technicians and engineers. They deeply believe in "placating the Machine Spirits" with rituals - the actual efficacy of those rituals ranges from being effective but misunderstood to being completely useless. Still, there remains a grain of truth in most of them, even if it is buried in superstition.</description>
         <thingClass>Building_WorkTable</thingClass>
+        <drawerType>MapMeshAndRealTime</drawerType>
         <graphicData>
             <texPath>Things/Buildings/RepairStation/BEWH_RepairStation</texPath>
             <graphicClass>Graphic_Multi</graphicClass>

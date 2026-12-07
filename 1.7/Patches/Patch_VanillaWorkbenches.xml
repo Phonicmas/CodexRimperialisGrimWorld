@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Militarum and Custodes gear is made at its own workbench by default. These two patches also allow the vanilla
+     workbenches. Off by default; switch them on in the mod's settings (needs a restart).
+     The weapon xpaths only match a recipeMaker without its own bench list, so gear retired by the Segmentum
+     option (an empty, non-inheriting list) stays retired whichever patch runs first. -->
+<Patch>
+
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Militarum gear can be made at vanilla workbenches</label>
+        <tooltip>Astra Militarum gear is normally made only at the Militarum workbench. With this on it can also be made at vanilla workbenches: cloth uniforms and webbing at the tailoring benches; flak and carapace armor and helmets at the machining table and fabrication bench; lasguns, autoguns, shotguns, grenade launchers, knives, chainswords and Earthshaker shells at the machining table; plasma, melta, flamer, bolt, power and force weapons at the fabrication bench. Requires a restart.</tooltip>
+        <id>BEWH_Codex_VanillaWorkbenches_Militarum</id>
+        <category>BEWH_CodexRimperialis_OptionsWorkbenches</category>
+        <order>10</order>
+        <operations>
+
+            <!-- Cloth: tailoring benches -->
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_GuardFatigues" or defName="BEWH_GuardWebbing" or defName="BEWH_MordianUniform" or defName="BEWH_MordianHeadgear" or defName="BEWH_TallarnHeadgear" or defName="BEWH_TanithUniform" or defName="BEWH_TanithHeadgear" or defName="BEWH_ValhallanHeadgear" or defName="BEWH_CommissarUniform" or defName="BEWH_CommissarHeadgear" or defName="BEWH_PriestUniform" or defName="BEWH_PriestHeadgear" or defName="BEWH_KriegOfficerUniform"]/recipeMaker/recipeUsers[li]</xpath>
+                <value>
+                    <li>ElectricTailoringBench</li>
+                    <li>HandTailoringBench</li>
+                </value>
+            </li>
+
+            <!-- Flak and carapace armor, helmets: machining table and fabrication bench -->
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[@Name="BEWH_MilitarumArmorBase" or @Name="BEWH_MilitarumHeadgearBase"]/recipeMaker/recipeUsers</xpath>
+                <value>
+                    <li>TableMachining</li>
+                    <li>FabricationBench</li>
+                </value>
+            </li>
+
+            <!-- Industrial-tier weapons: machining table -->
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_MilitarumShotgun" or defName="BEWH_AutogunAgripinaa" or defName="BEWH_LaspistolKantrael" or defName="BEWH_LasgunKantrael" or defName="BEWH_LonglasCadian" or defName="BEWH_HellgunCadian" or defName="BEWH_GrenadeLauncherKrieg" or defName="BEWH_MilitarumCombatKnife" or defName="BEWH_ChainswordCadian" or defName="BEWH_EntrenchingToolKrieg"]/recipeMaker[not(recipeUsers)]</xpath>
+                <value>
+                    <recipeUsers>
+                        <li>TableMachining</li>
+                    </recipeUsers>
+                </value>
+            </li>
+
+            <!-- Plasma, melta, bolt, power and force weapons: fabrication bench -->
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_FlamerCadian" or defName="BEWH_MeltagunCadian" or defName="BEWH_PlasmaPistolMagnacore" or defName="BEWH_PlasmaGunMagnacore" or defName="BEWH_BoltPistolCeres" or defName="BEWH_BolterLocke" or defName="BEWH_PowerSwordMunitorum" or defName="BEWH_PowerSabreLuciferBlack" or defName="BEWH_PowerGlaiveLuciferBlack" or defName="BEWH_ForceStaffEquinox"]/recipeMaker[not(recipeUsers)]</xpath>
+                <value>
+                    <recipeUsers>
+                        <li>FabricationBench</li>
+                    </recipeUsers>
+                </value>
+            </li>
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_PowerFistMilitarum"]/recipeMaker/recipeUsers</xpath>
+                <value>
+                    <li>FabricationBench</li>
+                </value>
+            </li>
+
+            <!-- Earthshaker shells: machining table -->
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[@Name="BEWH_EarthshakerShellBase"]/recipeMaker/recipeUsers</xpath>
+                <value>
+                    <li>TableMachining</li>
+                </value>
+            </li>
+
+        </operations>
+    </Operation>
+
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Custodes gear can be made at vanilla workbenches</label>
+        <tooltip>Custodian and Sister of Silence armor, shields and weapons are normally made only at the Custodes workbench. With this on they can also be made at the fabrication bench. Requires a restart.</tooltip>
+        <id>BEWH_Codex_VanillaWorkbenches_Custodes</id>
+        <category>BEWH_CodexRimperialis_OptionsWorkbenches</category>
+        <order>30</order>
+        <operations>
+
+            <!-- Custodian and Sister of Silence armor, shields and weapons: fabrication bench -->
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[defName="BEWH_CustodianArmor" or defName="BEWH_CustodianHelmet" or defName="BEWH_AllarusArmor" or defName="BEWH_AllarusHelmet" or defName="BEWH_SisterOfSilenceArmor" or defName="BEWH_SisterOfSilenceHelmet" or defName="BEWH_ExecutionerGreatblade" or defName="BEWH_VratineBolter" or @Name="BEWH_ImperialShieldBase" or @Name="BEWH_CustodianMeleeBase" or @Name="BEWH_CustodianRangedBase"]/recipeMaker/recipeUsers</xpath>
+                <value>
+                    <li>FabricationBench</li>
+                </value>
+            </li>
+
+        </operations>
+    </Operation>
+
+</Patch>

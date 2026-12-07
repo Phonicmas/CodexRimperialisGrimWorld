@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Astartes gear (Mankind's Finest, its Armory, the chapter mods and Codex's own) is made at the Astartes workbench.
+     The toggle also allows the fabrication bench again. Off by default; switch it on in the mod's settings
+     (needs a restart). It has to stay below the replace in this file. -->
+<Patch>
+
+    <Operation Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[@Name="BEWH_PowerArmorBase" or @Name="BEWH_PowerArmorHelmetBase" or @Name="BEWH_AstartesRangedBase" or @Name="BEWH_AstartesMeleeBase" or @Name="BEWH_ApothecaryToolGeneseed" or defName="BEWH_Undersuit"]/recipeMaker/recipeUsers</xpath>
+        <value>
+            <recipeUsers Inherit="False">
+                <li>BEWH_AstartesWorkbench</li>
+            </recipeUsers>
+        </value>
+    </Operation>
+
+    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+        <defaultValue>False</defaultValue>
+        <label>Astartes gear can be made at vanilla workbenches</label>
+        <tooltip>Astartes armor, weapons, shields and apothecary tools, including those from Mankind's Finest and its Armory, are normally made only at the Astartes workbench. With this on they can also be made at the fabrication bench. Requires a restart.</tooltip>
+        <id>BEWH_Codex_VanillaWorkbenches_Astartes</id>
+        <category>BEWH_CodexRimperialis_OptionsWorkbenches</category>
+        <order>20</order>
+        <operations>
+
+            <li Class="PatchOperationAdd">
+                <xpath>Defs/ThingDef[@Name="BEWH_PowerArmorBase" or @Name="BEWH_PowerArmorHelmetBase" or @Name="BEWH_AstartesRangedBase" or @Name="BEWH_AstartesMeleeBase" or @Name="BEWH_ApothecaryToolGeneseed" or defName="BEWH_Undersuit" or defName="BEWH_AstartesCombatShield" or defName="BEWH_AstartesStormShield" or defName="BEWH_AstartesPrimarisShield"]/recipeMaker/recipeUsers</xpath>
+                <value>
+                    <li>FabricationBench</li>
+                </value>
+            </li>
+
+        </operations>
+    </Operation>
+
+</Patch>

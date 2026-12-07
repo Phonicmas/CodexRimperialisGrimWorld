@@ -14,7 +14,7 @@ The Sister of Silence are an ancient order of Blanks - a form of mutant that is 
                 <Crafting>12</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_SilentSisterhood</li>
@@ -103,7 +103,7 @@ Sisters of Silence primarily communicate in their own sign language, known as "T
                 <Crafting>12</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="false">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <researchPrerequisites Inherit="False">
                 <li>BEWH_SilentSisterhood</li>

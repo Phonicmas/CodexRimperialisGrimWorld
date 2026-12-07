@@ -74,7 +74,7 @@
     <ResearchProjectDef>
         <defName>BEWH_MilitarumArmoury</defName>
         <label>Militarum armoury</label>
-        <description>Study the standard-issue patterns of the Astra Militarum. Unlocks the Militarum workbench along with lasguns, laspistols, autoguns, shotguns, combat knives and chainswords.</description>
+        <description>Study the standard-issue patterns of the Astra Militarum. Unlocks lasguns, laspistols, autoguns, shotguns, combat knives and chainswords, made at the Militarum workbench.</description>
         <techLevel>Industrial</techLevel>
         <tab>BEWH_CodexRimperialisTab</tab>
         <baseCost>1200</baseCost>

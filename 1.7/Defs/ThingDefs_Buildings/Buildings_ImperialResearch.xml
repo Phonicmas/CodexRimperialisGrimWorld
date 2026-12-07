@@ -11,6 +11,7 @@
             <drawSize>(3.35,3.35)</drawSize>
             <drawOffset>(0,0,0.15)</drawOffset>
         </graphicData>
+        <drawerType>MapMeshAndRealTime</drawerType>
         <uiIconScale>0.85</uiIconScale>
         <size>(3,3)</size>
         <rotatable>true</rotatable>

@@ -32,7 +32,6 @@
             <workSkill>Crafting</workSkill>
             <recipeUsers>
                 <li>BEWH_MilitarumWorkbench</li>
-                <li>TableMachining</li>
             </recipeUsers>
             <skillRequirements>
                 <Crafting>6</Crafting>

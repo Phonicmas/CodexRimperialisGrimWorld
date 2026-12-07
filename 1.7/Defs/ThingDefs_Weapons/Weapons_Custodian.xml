@@ -12,7 +12,7 @@
                 <Crafting>14</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="False">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <displayPriority>445</displayPriority>
             <researchPrerequisites Inherit="False">
@@ -39,7 +39,7 @@
                 <Crafting>14</Crafting>
             </skillRequirements>
             <recipeUsers Inherit="False">
-                <li>FabricationBench</li>
+                <li>BEWH_CustodesWorkbench</li>
             </recipeUsers>
             <displayPriority>445</displayPriority>
             <researchPrerequisites Inherit="False">

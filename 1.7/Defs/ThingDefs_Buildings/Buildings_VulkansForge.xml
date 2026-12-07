@@ -5,6 +5,7 @@
         <label>Vulkan's Forge</label>
         <description>A master forge patterned on the great works of the Primarch Vulkan. Its fires and servo-arms are precise enough to shape auramite and the relic armor of the Imperium's greatest heroes.</description>
         <thingClass>Building_WorkTable</thingClass>
+        <drawerType>MapMeshAndRealTime</drawerType>
         <tickerType>Normal</tickerType>
         <graphicData>
             <texPath>Things/Buildings/VulkanForge/RotI_Forge</texPath>

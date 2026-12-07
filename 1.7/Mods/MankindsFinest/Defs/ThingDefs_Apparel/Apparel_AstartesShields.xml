@@ -8,6 +8,9 @@
             <texPath>Things/Shields/Astartes/CombatShieldA/CombatShieldA</texPath>
         </graphicData>
         <recipeMaker>
+            <recipeUsers Inherit="False">
+                <li>BEWH_AstartesWorkbench</li>
+            </recipeUsers>
             <skillRequirements>
                 <Crafting>10</Crafting>
             </skillRequirements>
@@ -89,6 +92,9 @@
             <texPath>Things/Shields/Astartes/StormShieldA/StormShieldA</texPath>
         </graphicData>
         <recipeMaker>
+            <recipeUsers Inherit="False">
+                <li>BEWH_AstartesWorkbench</li>
+            </recipeUsers>
             <skillRequirements>
                 <Crafting>12</Crafting>
             </skillRequirements>
@@ -170,6 +176,9 @@
             <texPath>Things/Shields/Astartes/PrimarisShield/PrimarisShield</texPath>
         </graphicData>
         <recipeMaker>
+            <recipeUsers Inherit="False">
+                <li>BEWH_AstartesWorkbench</li>
+            </recipeUsers>
             <skillRequirements>
                 <Crafting>13</Crafting>
             </skillRequirements>

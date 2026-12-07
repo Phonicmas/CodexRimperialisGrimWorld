@@ -4,6 +4,7 @@
     <Operation Class="ModSettingsFramework.PatchOperationRadioButtons">
         <label>Segmentum: Imperial Guard lasgun and flak armour</label>
         <tooltip>Which lasgun, flak armour and flak helmet are used when Segmentum is loaded. The other set can no longer be crafted, bought or found on generated pawns, unless both are kept. Items already in a save are kept. Requires a restart.</tooltip>
+        <category>BEWH_CodexRimperialis_OptionsCompatibility</category>
         <order>0</order>
         <options>
             <li Class="ModSettingsFramework.PatchOperationModOption">
