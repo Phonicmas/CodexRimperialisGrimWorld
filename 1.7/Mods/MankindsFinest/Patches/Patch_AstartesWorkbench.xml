@@ -13,7 +13,7 @@
         </value>
     </Operation>
 
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Astartes gear can be made at vanilla workbenches</label>
         <tooltip>Astartes armor, weapons, shields and apothecary tools, including those from Mankind's Finest and its Armory, are normally made only at the Astartes workbench. With this on they can also be made at the fabrication bench. Requires a restart.</tooltip>

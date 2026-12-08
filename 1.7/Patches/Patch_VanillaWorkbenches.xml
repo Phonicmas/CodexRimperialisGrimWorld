@@ -5,7 +5,7 @@
      option (an empty, non-inheriting list) stays retired whichever patch runs first. -->
 <Patch>
 
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Militarum gear can be made at vanilla workbenches</label>
         <tooltip>Astra Militarum gear is normally made only at the Militarum workbench. With this on it can also be made at vanilla workbenches: cloth uniforms and webbing at the tailoring benches; flak and carapace armor and helmets at the machining table and fabrication bench; lasguns, autoguns, shotguns, grenade launchers, knives, chainswords and Earthshaker shells at the machining table; plasma, melta, flamer, bolt, power and force weapons at the fabrication bench. Requires a restart.</tooltip>
@@ -69,7 +69,7 @@
         </operations>
     </Operation>
 
-    <Operation Class="ModSettingsFramework.PatchOperationModOption">
+    <Operation Class="Core40k.PatchOperationToggle">
         <defaultValue>False</defaultValue>
         <label>Custodes gear can be made at vanilla workbenches</label>
         <tooltip>Custodian and Sister of Silence armor, shields and weapons are normally made only at the Custodes workbench. With this on they can also be made at the fabrication bench. Requires a restart.</tooltip>

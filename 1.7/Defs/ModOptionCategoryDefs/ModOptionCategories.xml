@@ -1,23 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Sections of the mod's settings page (ModSettingsFramework, part of the Vanilla Expanded Framework). -->
+<!-- Sections of this mod's list on the framework's "Patch options" settings tab (Core40k.PatchOperationToggle). -->
 <Defs>
 
-    <ModSettingsFramework.ModOptionCategoryDef>
+    <Core40k.PatchToggleCategoryDef>
         <defName>BEWH_CodexRimperialis_OptionsWorkbenches</defName>
         <label>Workbenches</label>
         <order>0</order>
-    </ModSettingsFramework.ModOptionCategoryDef>
+    </Core40k.PatchToggleCategoryDef>
 
-    <ModSettingsFramework.ModOptionCategoryDef>
+    <Core40k.PatchToggleCategoryDef>
         <defName>BEWH_CodexRimperialis_OptionsMaterials</defName>
         <label>Materials</label>
         <order>10</order>
-    </ModSettingsFramework.ModOptionCategoryDef>
+    </Core40k.PatchToggleCategoryDef>
 
-    <ModSettingsFramework.ModOptionCategoryDef>
+    <Core40k.PatchToggleCategoryDef>
         <defName>BEWH_CodexRimperialis_OptionsCompatibility</defName>
         <label>Mod compatibility</label>
         <order>20</order>
-    </ModSettingsFramework.ModOptionCategoryDef>
+    </Core40k.PatchToggleCategoryDef>
 
 </Defs>
