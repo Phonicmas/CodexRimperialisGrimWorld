@@ -454,6 +454,7 @@
         <colorAmount>0</colorAmount>
         <appliesTo>
             <li>BEWH_LasgunKantrael</li>
+            <li>BEWH_LascarbineAccatran</li>
         </appliesTo>
     </Core40k.AlternateBaseFormDef>
 
@@ -467,6 +468,160 @@
         <colorAmount>0</colorAmount>
         <appliesTo>
             <li>BEWH_MilitarumShotgun</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_LasgunLuciusNo98</defName>
+        <label>Lucius No. 98 lasgun</label>
+        <description>The standard lasgun of the Death Korps of Krieg. The Lucius No. 98 fires a hotter, more powerful las-bolt than most patterns, at the cost of a power pack that runs dry sooner and a frame that must be kept scrupulously clean.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_LasgunLuciusNo98</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_LasgunLuciusNo98</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(0.92,0.92)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_LasgunKantrael</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_LasgunVossMkI</defName>
+        <label>Voss Mk I lasgun</label>
+        <description>A Voss-pattern lasgun of the Armageddon Steel Legion, built in the hive factories of Armageddon. Its folding stock and rugged construction make it well suited to mechanised infantry who fight from the back of a Chimera.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_LasgunVossMkI</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_LasgunVossMkI</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.08,1.08)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_LasgunKantrael</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_LonglasLaslock</defName>
+        <label>Vostroyan las-lock</label>
+        <description>An heirloom las-lock of the Vostroyan Firstborn, its long barrel and ornate wooden furniture handed down from one firstborn son to the next. Antiquated as it looks, it is every bit as deadly at range as a modern long-las.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_LonglasLaslock</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_LonglasLaslock</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.18,1.18)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_LonglasCadian</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_AutogunAgripinaaU90</defName>
+        <label>Agripinaa U90 autogun</label>
+        <description>A fully automatic variant of the Agripinaa autogun. Cheap and simple to make, it is the backbone of countless planetary defence forces and penal legions.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_AutogunAgripinaaU90</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_AutogunAgripinaaU90</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.2,1.2)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AutogunAgripinaa</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_AutogunOrlock</defName>
+        <label>Orlock autogun</label>
+        <description>A heavy-framed autogun of hive-world make, the kind favored by Necromundan gangs and the regiments raised from them. Its hazard-striped casing is more a warning to its user than to its target.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_AutogunOrlock</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_AutogunOrlock</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.16,1.16)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AutogunAgripinaa</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PlasmaGunAccatran</defName>
+        <label>Accatran plasma gun</label>
+        <description>An Accatran-pattern plasma gun as issued to the Elysian Drop Troops. Its compact frame makes it easier to carry on a grav-chute drop than the bulkier Magnacore.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_PlasmaGunAccatran</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_PlasmaGunAccatran</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.06,1.06)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_PlasmaGunMagnacore</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_MeltagunAccatran</defName>
+        <label>Accatran meltagun</label>
+        <description>An Accatran-pattern meltagun of the Elysian Drop Troops, used to crack open enemy armor moments after landing behind their lines.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_MeltagunAccatran</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_MeltagunAccatran</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.11,1.11)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_MeltagunCadian</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_HellgunLuciferBlack</defName>
+        <label>Lucifer Black hellgun</label>
+        <description>A hellgun of the Lucifer Blacks, finished in their dark colors. Its sealed power cell feeds a barrel that throws las-bolts hot enough to burn through flak armor.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_HellgunLuciferBlack</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_HellgunLuciferBlack</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.01,1.01)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_HellgunCadian</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_BolterLuciferBlack</defName>
+        <label>Lucifer Black bolter</label>
+        <description>A boltgun scaled for the Lucifer Blacks, one of the few Imperial Army formations trusted with bolt weapons since the days of the Great Crusade.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_BolterLuciferBlack</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_BolterLuciferBlack</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(0.62,0.62)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_BolterLocke</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_CombatKnifeCatachanFang</defName>
+        <label>Catachan fang</label>
+        <description>The long, broad-bladed jungle knife of the Catachan Jungle Fighters. Every Catachan carries one, and most would sooner lose a lasgun than their fang.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_CombatKnifeCatachanFang</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_CombatKnifeCatachanFang</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(0.82,0.82)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_MilitarumCombatKnife</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_LascarbineCatachanMk4</defName>
+        <label>Catachan Mk 4 lascarbine</label>
+        <description>A Mk 4 lascarbine of the Catachan Jungle Fighters, cut down for fighting in dense jungle where a long barrel would only catch on vines.</description>
+        <iconPath>Things/Weapons/Guard/BEWH_LascarbineCatachanMk4</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Guard/BEWH_LascarbineCatachanMk4</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(0.87,0.87)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_LascarbineAccatran</li>
         </appliesTo>
     </Core40k.AlternateBaseFormDef>
 

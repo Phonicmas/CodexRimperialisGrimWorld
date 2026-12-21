@@ -1,0 +1,501 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <!-- Mannable 1x1 weapon emplacements -->
+    <ThingDef Name="BEWH_MilitarumMannedEmplacementBase" ParentName="AutocannonTurret" Abstract="True">
+        <graphicData>
+            <drawSize>(1.3, 1.3)</drawSize>
+        </graphicData>
+        <uiIconScale>1.1</uiIconScale>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsSecurity</li>
+        </thingCategories>
+        <size>(1,1)</size>
+        <rotatable>true</rotatable>
+        <hasInteractionCell>true</hasInteractionCell>
+        <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+        <designationCategory>BEWH_RimDarkCategory</designationCategory>
+        <constructionSkillPrerequisite>6</constructionSkillPrerequisite>
+        <stuffCategories>
+            <li>Metallic</li>
+        </stuffCategories>
+        <costStuffCount>60</costStuffCount>
+        <statBases>
+            <MaxHitPoints>260</MaxHitPoints>
+            <WorkToBuild>9000</WorkToBuild>
+            <Mass>35</Mass>
+            <Beauty>-10</Beauty>
+        </statBases>
+        <building>
+            <turretTopOffset>(0, 0.05)</turretTopOffset>
+        </building>
+        <placeWorkers>
+            <li>PlaceWorker_PreventInteractionSpotOverlap</li>
+        </placeWorkers>
+        <researchPrerequisites>
+            <li>BEWH_MilitarumEmplacements</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>BEWH_MilitarumHeavyBoltRound</defName>
+        <label>heavy bolter round</label>
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>22</damageAmountBase>
+            <armorPenetrationBase>0.42</armorPenetrationBase>
+            <stoppingPower>0.45</stoppingPower>
+            <speed>70</speed>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_MilitarumMannedEmplacementBase">
+        <defName>BEWH_HeavyBolterEmplacement</defName>
+        <label>heavy bolter emplacement</label>
+        <description>A heavy bolter on a tripod mount, crewed by a single gunner. It fires long bursts of mass-reactive bolts, enough to break an infantry charge.\n\nA baseline human cannot carry a heavy bolter like an Astartes can, so the Astra Militarum fields them in emplacements and two-man weapon teams.</description>
+        <uiIconPath>Things/Buildings/MilitarumEmplacements/BEWH_EmplacementHeavyBolter_Top</uiIconPath>
+        <costList>
+            <Steel>120</Steel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <ShootingAccuracyTurret>0.96</ShootingAccuracyTurret>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Mannable">
+                <manWorkType>Violent</manWorkType>
+            </li>
+            <li Class="CompProperties_Refuelable">
+                <fuelLabel>Shots until reload</fuelLabel>
+                <fuelGizmoLabel>Current ammo</fuelGizmoLabel>
+                <outOfFuelMessage>Needs more ammo</outOfFuelMessage>
+                <fuelFilter><thingDefs><li>Steel</li></thingDefs></fuelFilter>
+                <fuelCapacity>120</fuelCapacity>
+                <fuelMultiplier>1</fuelMultiplier>
+                <initialFuelPercent>1</initialFuelPercent>
+                <autoRefuelPercent>0.5</autoRefuelPercent>
+                <showFuelGizmo>true</showFuelGizmo>
+                <minimumFueledThreshold>1</minimumFueledThreshold>
+                <factorByDifficulty>true</factorByDifficulty>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+            </li>
+        </comps>
+        <building>
+            <turretGunDef>BEWH_HeavyBolterEmplacementGun</turretGunDef>
+            <turretTopDrawSize>1.8</turretTopDrawSize>
+            <turretBurstCooldownTime>2.5</turretBurstCooldownTime>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>BEWH_HeavyBolterEmplacementGun</defName>
+        <label>mounted heavy bolter</label>
+        <description>A heavy bolter fitted to a tripod mount so that a baseline human can fire it.</description>
+        <recoilPower>3</recoilPower>
+        <graphicData>
+            <texPath>Things/Buildings/MilitarumEmplacements/BEWH_EmplacementHeavyBolter_Top</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>15</Mass>
+            <AccuracyTouch>0.85</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.7</AccuracyMedium>
+            <AccuracyLong>0.55</AccuracyLong>
+            <RangedWeapon_Cooldown>2.5</RangedWeapon_Cooldown>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>BEWH_MilitarumHeavyBoltRound</defaultProjectile>
+                <warmupTime>1.5</warmupTime>
+                <range>32</range>
+                <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+                <burstShotCount>8</burstShotCount>
+                <soundCast>BEWH_Heavy_Bolt_Gun_Sound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>8</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>BEWH_MilitarumAutocannonShell</defName>
+        <label>autocannon shell</label>
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Big</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.2</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>30</damageAmountBase>
+            <armorPenetrationBase>0.45</armorPenetrationBase>
+            <stoppingPower>1.5</stoppingPower>
+            <speed>80</speed>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_MilitarumMannedEmplacementBase">
+        <defName>BEWH_AutocannonEmplacement</defName>
+        <label>autocannon emplacement</label>
+        <description>An autocannon on a heavy mount, crewed by a single gunner. Its large-caliber shells hit hard and reach far, punching through heavy infantry and light vehicles alike.</description>
+        <uiIconPath>Things/Buildings/MilitarumEmplacements/BEWH_EmplacementAutocannon_Top</uiIconPath>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <costList>
+            <Steel>150</Steel>
+            <Plasteel>20</Plasteel>
+            <ComponentIndustrial>5</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Mannable">
+                <manWorkType>Violent</manWorkType>
+            </li>
+            <li Class="CompProperties_Refuelable">
+                <fuelLabel>Shots until reload</fuelLabel>
+                <fuelGizmoLabel>Current ammo</fuelGizmoLabel>
+                <outOfFuelMessage>Needs more ammo</outOfFuelMessage>
+                <fuelFilter><thingDefs><li>Steel</li></thingDefs></fuelFilter>
+                <fuelCapacity>90</fuelCapacity>
+                <fuelMultiplier>0.5</fuelMultiplier>
+                <initialFuelPercent>1</initialFuelPercent>
+                <autoRefuelPercent>0.5</autoRefuelPercent>
+                <showFuelGizmo>true</showFuelGizmo>
+                <minimumFueledThreshold>1</minimumFueledThreshold>
+                <factorByDifficulty>true</factorByDifficulty>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+            </li>
+        </comps>
+        <building>
+            <turretGunDef>BEWH_AutocannonEmplacementGun</turretGunDef>
+            <turretTopDrawSize>1.9</turretTopDrawSize>
+            <turretBurstCooldownTime>3</turretBurstCooldownTime>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>BEWH_AutocannonEmplacementGun</defName>
+        <label>mounted autocannon</label>
+        <description>An autocannon fitted to a heavy mount for use by the Imperial Guard.</description>
+        <recoilPower>3</recoilPower>
+        <graphicData>
+            <texPath>Things/Buildings/MilitarumEmplacements/BEWH_EmplacementAutocannon_Top</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>20</Mass>
+            <AccuracyTouch>0.6</AccuracyTouch>
+            <AccuracyShort>0.8</AccuracyShort>
+            <AccuracyMedium>0.9</AccuracyMedium>
+            <AccuracyLong>0.7</AccuracyLong>
+            <RangedWeapon_Cooldown>3</RangedWeapon_Cooldown>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>BEWH_MilitarumAutocannonShell</defaultProjectile>
+                <warmupTime>2</warmupTime>
+                <range>35</range>
+                <ticksBetweenBurstShots>17</ticksBetweenBurstShots>
+                <burstShotCount>3</burstShotCount>
+                <soundCast>Shot_Autocannon</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>9</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet" Class="VEF.Weapons.LaserBeamDef">
+        <defName>BEWH_MilitarumLascannonBeam</defName>
+        <label>lascannon shot</label>
+        <thingClass>VEF.Weapons.LaserBeam</thingClass>
+        <drawOffscreen>true</drawOffscreen>
+        <beamGraphic>BEWH_GrimBeamGraphic</beamGraphic>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+            <texPath>Things/Projectiles/Custodes/Las_Bolt</texPath>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>2.2</drawSize>
+        </graphicData>
+        <explosionEffect>BEWH_GrimLaserImpact</explosionEffect>
+        <hitLivingEffect>BEWH_GrimLaserLivingImpact</hitLivingEffect>
+        <projectile>
+            <damageDef>Burn</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <armorPenetrationBase>0.7</armorPenetrationBase>
+            <stoppingPower>2</stoppingPower>
+            <speed>1000</speed>
+        </projectile>
+        <seam>0</seam>
+        <textures>
+            <li>Things/Projectiles/Custodes/Las_Bolt</li>
+        </textures>
+        <causefireChance>0.1</causefireChance>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_MilitarumMannedEmplacementBase">
+        <defName>BEWH_LascannonEmplacement</defName>
+        <label>lascannon emplacement</label>
+        <description>A lascannon on a heavy mount, crewed by a single gunner and fed from the colony's power grid. Slow to fire but deadly accurate at long range, it is the Guard's answer to enemy armor and monsters.\n\nIts capacitors can explode if the emplacement is badly damaged.</description>
+        <uiIconPath>Things/Buildings/MilitarumEmplacements/BEWH_EmplacementLascannon_Top</uiIconPath>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <costList>
+            <Steel>100</Steel>
+            <Plasteel>40</Plasteel>
+            <ComponentIndustrial>8</ComponentIndustrial>
+        </costList>
+        <statBases>
+            <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Explosive">
+                <wickTicks>240</wickTicks>
+                <explosiveRadius>3.9</explosiveRadius>
+                <explosiveDamageType>Bomb</explosiveDamageType>
+                <chanceNeverExplodeFromDamage>0.5</chanceNeverExplodeFromDamage>
+            </li>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Mannable">
+                <manWorkType>Violent</manWorkType>
+            </li>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>750</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+        </comps>
+        <building>
+            <turretGunDef>BEWH_LascannonEmplacementGun</turretGunDef>
+            <turretTopDrawSize>1.9</turretTopDrawSize>
+            <turretBurstCooldownTime>3.5</turretBurstCooldownTime>
+        </building>
+        <researchPrerequisites>
+            <li>BEWH_LasRefinement</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>BEWH_LascannonEmplacementGun</defName>
+        <label>mounted lascannon</label>
+        <description>A lascannon fitted to a heavy mount for use by the Imperial Guard.</description>
+        <recoilPower>3</recoilPower>
+        <graphicData>
+            <texPath>Things/Buildings/MilitarumEmplacements/BEWH_EmplacementLascannon_Top</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>20</Mass>
+            <AccuracyTouch>0.4</AccuracyTouch>
+            <AccuracyShort>0.55</AccuracyShort>
+            <AccuracyMedium>0.85</AccuracyMedium>
+            <AccuracyLong>0.9</AccuracyLong>
+            <RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>BEWH_MilitarumLascannonBeam</defaultProjectile>
+                <warmupTime>2.2</warmupTime>
+                <range>40</range>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>BEWH_LascannonSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>8</muzzleFlashScale>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <!-- Automated 2x2 Tarantula sentry guns -->
+    <ThingDef Name="BEWH_TarantulaTurretBase" ParentName="AutocannonTurret" Abstract="True">
+        <graphicData>
+            <texPath>Things/Buildings/MilitarumEmplacements/BEWH_Tarantula_Base</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>(3.2, 3.2)</drawSize>
+            <drawOffset>(0,0,0)</drawOffset>
+        </graphicData>
+        <uiIconScale>1.1</uiIconScale>
+        <minifiedDef>MinifiedThing</minifiedDef>
+        <thingCategories>
+            <li>BuildingsSecurity</li>
+        </thingCategories>
+        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+        <designationCategory>BEWH_RimDarkCategory</designationCategory>
+        <constructionSkillPrerequisite>8</constructionSkillPrerequisite>
+        <stuffCategories>
+            <li>Metallic</li>
+        </stuffCategories>
+        <costStuffCount>100</costStuffCount>
+        <statBases>
+            <MaxHitPoints>400</MaxHitPoints>
+            <WorkToBuild>18000</WorkToBuild>
+            <Mass>60</Mass>
+        </statBases>
+        <building>
+            <turretTopDrawSize>3</turretTopDrawSize>
+            <turretTopOffset>(0, 0)</turretTopOffset>
+        </building>
+        <researchPrerequisites>
+            <li>BEWH_MilitarumEmplacements</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_TarantulaTurretBase">
+        <defName>BEWH_TarantulaHeavyBolter</defName>
+        <label>Tarantula heavy bolter</label>
+        <description>A Tarantula sentry gun armed with twin-linked heavy bolters. Its simple machine spirit tracks and engages targets without a crew, making it a common sight on the perimeter of Imperial outposts.\n\nThe Tarantula is far simpler than the turrets of the Adeptus Astartes, but it can be built in numbers.</description>
+        <uiIconPath>Things/Buildings/MilitarumEmplacements/BEWH_TarantulaHeavyBolter_UI</uiIconPath>
+        <costList>
+            <Steel>100</Steel>
+            <Plasteel>40</Plasteel>
+            <ComponentIndustrial>6</ComponentIndustrial>
+            <ComponentSpacer>1</ComponentSpacer>
+        </costList>
+        <statBases>
+            <ShootingAccuracyTurret>0.96</ShootingAccuracyTurret>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Refuelable">
+                <fuelLabel>Shots until reload</fuelLabel>
+                <fuelGizmoLabel>Current ammo</fuelGizmoLabel>
+                <outOfFuelMessage>Needs more ammo</outOfFuelMessage>
+                <fuelFilter><thingDefs><li>Steel</li></thingDefs></fuelFilter>
+                <fuelCapacity>200</fuelCapacity>
+                <fuelMultiplier>1</fuelMultiplier>
+                <initialFuelPercent>1</initialFuelPercent>
+                <autoRefuelPercent>0.5</autoRefuelPercent>
+                <showFuelGizmo>true</showFuelGizmo>
+                <minimumFueledThreshold>1</minimumFueledThreshold>
+                <factorByDifficulty>true</factorByDifficulty>
+                <consumeFuelOnlyWhenUsed>true</consumeFuelOnlyWhenUsed>
+                <fuelIconPath>UI/Overlays/Barrel</fuelIconPath>
+            </li>
+        </comps>
+        <building>
+            <turretGunDef>BEWH_TarantulaHeavyBolterGun</turretGunDef>
+            <turretBurstCooldownTime>3.5</turretBurstCooldownTime>
+        </building>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>BEWH_TarantulaHeavyBolterGun</defName>
+        <label>twin heavy bolter</label>
+        <description>Twin-linked heavy bolters, aimed and fired by the Tarantula's machine spirit.</description>
+        <recoilPower>3</recoilPower>
+        <graphicData>
+            <texPath>Things/Buildings/MilitarumEmplacements/BEWH_TarantulaHeavyBolter_Top</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>15</Mass>
+            <AccuracyTouch>0.85</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.65</AccuracyMedium>
+            <AccuracyLong>0.5</AccuracyLong>
+            <RangedWeapon_Cooldown>3.5</RangedWeapon_Cooldown>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>BEWH_MilitarumHeavyBoltRound</defaultProjectile>
+                <warmupTime>0</warmupTime>
+                <range>32</range>
+                <ticksBetweenBurstShots>9</ticksBetweenBurstShots>
+                <burstShotCount>8</burstShotCount>
+                <soundCast>BEWH_Heavy_Bolt_Gun_Sound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>8</muzzleFlashScale>
+                <consumeFuelPerShot>1</consumeFuelPerShot>
+            </li>
+        </verbs>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_TarantulaTurretBase">
+        <defName>BEWH_TarantulaLascannon</defName>
+        <label>Tarantula lascannon</label>
+        <description>A Tarantula sentry gun armed with twin-linked lascannons and fed from the colony's power grid. It engages armored targets at long range without a crew.\n\nIts capacitors can explode if the turret is badly damaged.</description>
+        <uiIconPath>Things/Buildings/MilitarumEmplacements/BEWH_TarantulaLascannon_UI</uiIconPath>
+        <costList>
+            <Steel>100</Steel>
+            <Plasteel>60</Plasteel>
+            <ComponentIndustrial>8</ComponentIndustrial>
+            <ComponentSpacer>1</ComponentSpacer>
+        </costList>
+        <statBases>
+            <ShootingAccuracyTurret>0.98</ShootingAccuracyTurret>
+        </statBases>
+        <comps>
+            <li Class="CompProperties_Explosive">
+                <wickTicks>240</wickTicks>
+                <explosiveRadius>4.9</explosiveRadius>
+                <explosiveDamageType>Bomb</explosiveDamageType>
+                <chanceNeverExplodeFromDamage>0.5</chanceNeverExplodeFromDamage>
+            </li>
+            <li Class="CompProperties_Forbiddable"/>
+            <li Class="CompProperties_Power">
+                <compClass>CompPowerTrader</compClass>
+                <basePowerConsumption>750</basePowerConsumption>
+            </li>
+            <li Class="CompProperties_Flickable"/>
+        </comps>
+        <building>
+            <turretGunDef>BEWH_TarantulaLascannonGun</turretGunDef>
+            <turretBurstCooldownTime>3.8</turretBurstCooldownTime>
+        </building>
+        <researchPrerequisites>
+            <li>BEWH_LasRefinement</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseWeaponTurret">
+        <defName>BEWH_TarantulaLascannonGun</defName>
+        <label>twin lascannon</label>
+        <description>Twin-linked lascannons, aimed and fired by the Tarantula's machine spirit.</description>
+        <recoilPower>3</recoilPower>
+        <graphicData>
+            <texPath>Things/Buildings/MilitarumEmplacements/BEWH_TarantulaLascannon_Top</texPath>
+        </graphicData>
+        <statBases>
+            <Mass>15</Mass>
+            <AccuracyTouch>0.4</AccuracyTouch>
+            <AccuracyShort>0.55</AccuracyShort>
+            <AccuracyMedium>0.85</AccuracyMedium>
+            <AccuracyLong>0.9</AccuracyLong>
+            <RangedWeapon_Cooldown>3.8</RangedWeapon_Cooldown>
+            <DeteriorationRate>0</DeteriorationRate>
+            <Flammability>0</Flammability>
+        </statBases>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <defaultProjectile>BEWH_MilitarumLascannonBeam</defaultProjectile>
+                <warmupTime>2</warmupTime>
+                <range>38</range>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>BEWH_LascannonSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>8</muzzleFlashScale>
+            </li>
+        </verbs>
+    </ThingDef>
+
+</Defs>

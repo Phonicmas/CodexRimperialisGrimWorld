@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>BEWH_Trench</defName>
+        <label>trench</label>
+        <description>A shallow trench lined with wooden boards. Pawns standing in a line of trenches are hard to hit from the front, and anyone moving through one is slowed. Heavy explosives tear trenches apart.\n\nOn Krieg and a thousand other battlefields, the Imperial Guard has fought and died in trench lines that stretch for hundreds of miles.</description>
+        <thingClass>Building</thingClass>
+        <graphicData>
+            <texPath>Things/Structures/Trench/BEWH_Trench_Atlas</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <linkType>Basic</linkType>
+            <linkFlags>
+                <li>Custom6</li>
+            </linkFlags>
+        </graphicData>
+        <uiIconPath>Things/Structures/Trench/BEWH_Trench_UI</uiIconPath>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>Standable</passability>
+        <pathCost>80</pathCost>
+        <pathCostIgnoreRepeat>false</pathCostIgnoreRepeat>
+        <fillPercent>0.7</fillPercent>
+        <castEdgeShadows>false</castEdgeShadows>
+        <staticSunShadowHeight>0</staticSunShadowHeight>
+        <blockLight>false</blockLight>
+        <coversFloor>false</coversFloor>
+        <holdsRoof>false</holdsRoof>
+        <rotatable>false</rotatable>
+        <tickerType>Never</tickerType>
+        <statBases>
+            <MaxHitPoints>200</MaxHitPoints>
+            <WorkToBuild>700</WorkToBuild>
+            <Flammability>0.05</Flammability>
+            <Beauty>-2</Beauty>
+        </statBases>
+        <costList>
+            <WoodLog>10</WoodLog>
+            <Steel>4</Steel>
+        </costList>
+        <damageMultipliers>
+            <li>
+                <damageDef>Bomb</damageDef>
+                <multiplier>2</multiplier>
+            </li>
+        </damageMultipliers>
+        <leaveResourcesWhenKilled>false</leaveResourcesWhenKilled>
+        <constructEffect>ConstructDirt</constructEffect>
+        <repairEffect>ConstructDirt</repairEffect>
+        <terrainAffordanceNeeded>Light</terrainAffordanceNeeded>
+        <building>
+            <isInert>true</isInert>
+            <ai_chillDestination>false</ai_chillDestination>
+            <blueprintGraphicData>
+                <texPath>Things/Structures/Trench/BEWH_Trench_Blueprint_Atlas</texPath>
+            </blueprintGraphicData>
+        </building>
+        <drawStyleCategory>Walls</drawStyleCategory>
+        <designationCategory>BEWH_RimDarkCategory</designationCategory>
+        <researchPrerequisites>
+            <li>BEWH_MilitarumFortifications</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+    <ThingDef ParentName="BuildingBase">
+        <defName>BEWH_TrenchBarricade</defName>
+        <label>trench barricade</label>
+        <description>A waist-high stone barricade, usually raised along the edge of a trench line to give its defenders extra cover. Like other barricades, it blocks animals the same way a fence does.</description>
+        <thingClass>Building</thingClass>
+        <graphicData>
+            <texPath>Things/Structures/Trench/BEWH_TrenchBarricade_Atlas</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <linkType>Basic</linkType>
+            <linkFlags>
+                <li>Barricades</li>
+            </linkFlags>
+        </graphicData>
+        <uiIconPath>Things/Structures/Trench/BEWH_TrenchBarricade_UI</uiIconPath>
+        <uiIconScale>1.2</uiIconScale>
+        <altitudeLayer>Building</altitudeLayer>
+        <passability>PassThroughOnly</passability>
+        <pathCost>42</pathCost>
+        <pathCostIgnoreRepeat>true</pathCostIgnoreRepeat>
+        <fillPercent>0.55</fillPercent>
+        <castEdgeShadows>true</castEdgeShadows>
+        <staticSunShadowHeight>0.20</staticSunShadowHeight>
+        <canOverlapZones>false</canOverlapZones>
+        <rotatable>false</rotatable>
+        <neverMultiSelect>true</neverMultiSelect>
+        <statBases>
+            <MaxHitPoints>300</MaxHitPoints>
+            <WorkToBuild>300</WorkToBuild>
+            <Flammability>0</Flammability>
+            <Beauty>-3</Beauty>
+        </statBases>
+        <stuffCategories>
+            <li>Stony</li>
+        </stuffCategories>
+        <costStuffCount>5</costStuffCount>
+        <filthLeaving>Filth_RubbleBuilding</filthLeaving>
+        <useStuffTerrainAffordance>true</useStuffTerrainAffordance>
+        <terrainAffordanceNeeded>Heavy</terrainAffordanceNeeded>
+        <building>
+            <isInert>true</isInert>
+            <isFence>true</isFence>
+            <ai_chillDestination>false</ai_chillDestination>
+            <isPlaceOverableWall>true</isPlaceOverableWall>
+            <paintable>true</paintable>
+            <blueprintGraphicData>
+                <texPath>Things/Structures/Trench/BEWH_TrenchBarricade_Blueprint_Atlas</texPath>
+            </blueprintGraphicData>
+        </building>
+        <drawStyleCategory>Walls</drawStyleCategory>
+        <designationCategory>BEWH_RimDarkCategory</designationCategory>
+        <researchPrerequisites>
+            <li>BEWH_MilitarumFortifications</li>
+        </researchPrerequisites>
+    </ThingDef>
+
+</Defs>

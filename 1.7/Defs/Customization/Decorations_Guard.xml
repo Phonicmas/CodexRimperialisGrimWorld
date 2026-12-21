@@ -11,6 +11,9 @@
         <appliesTo>
             <li>BEWH_CatachanFlak</li>
         </appliesTo>
+        <appliesToBodyTypes>
+            <li>Male</li>
+        </appliesToBodyTypes>
         <drawSize>(1.0,1.0)</drawSize>
         <drawData>
             <dataNorth>

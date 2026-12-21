@@ -81,7 +81,7 @@
                     <parentTagDef>Body</parentTagDef>
                     <drawData>
                         <defaultData>
-                            <layer>90</layer>
+                            <layer>89</layer>
                         </defaultData>
                         <dataNorth>
                             <layer>-5</layer>
@@ -94,7 +94,7 @@
                             <offset>(-0.25, 0, -0.15)</offset>
                         </dataWest>
                         <dataEast>
-                            <layer>90</layer>
+                            <layer>89</layer>
                             <offset>(0.25, 0, -0.15)</offset>
                         </dataEast>
                     </drawData>
@@ -164,7 +164,7 @@
                     <parentTagDef>Body</parentTagDef>
                     <drawData>
                         <defaultData>
-                            <layer>90</layer>
+                            <layer>89</layer>
                         </defaultData>
                         <dataNorth>
                             <layer>-5</layer>
@@ -177,7 +177,7 @@
                             <offset>(-0.25, 0, -0.15)</offset>
                         </dataWest>
                         <dataEast>
-                            <layer>90</layer>
+                            <layer>89</layer>
                             <offset>(0.25, 0, -0.15)</offset>
                         </dataEast>
                     </drawData>

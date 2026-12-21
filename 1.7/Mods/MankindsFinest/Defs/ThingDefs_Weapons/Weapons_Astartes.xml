@@ -1,0 +1,292 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BEWH_AstartesRangedBase">
+        <defName>BEWH_AstartesShotgun</defName>
+        <label>Astartes shotgun</label>
+        <description>A heavy combat shotgun scaled for an Astartes, firing a dense spread of large-gauge shot. Scouts and boarding parties favor it for clearing corridors and close terrain, where a single blast can stop a charging enemy dead.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Astartes/BEWH_AstartesShotgun</texPath>
+            <shaderType>Cutout</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.15</drawSize>
+        </graphicData>
+        <soundInteract>Interact_Shotgun</soundInteract>
+        <statBases>
+            <WorkToMake>30000</WorkToMake>
+            <Mass>4.5</Mass>
+            <AccuracyTouch>0.85</AccuracyTouch>
+            <AccuracyShort>0.85</AccuracyShort>
+            <AccuracyMedium>0.45</AccuracyMedium>
+            <AccuracyLong>0.2</AccuracyLong>
+            <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+        </statBases>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>9</Crafting>
+            </skillRequirements>
+        </recipeMaker>
+        <costList>
+            <Steel>60</Steel>
+            <Plasteel>30</Plasteel>
+            <ComponentIndustrial>4</ComponentIndustrial>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>BEWH_AstartesShotgunShell</defaultProjectile>
+                <warmupTime>0.7</warmupTime>
+                <range>16</range>
+                <burstShotCount>8</burstShotCount>
+                <ticksBetweenBurstShots>0</ticksBetweenBurstShots>
+                <soundCast>BEWH_MilitarumShotgunSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>10</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.18</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.18</armorPenetration>
+            </li>
+        </tools>
+        <comps>
+            <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+        </comps>
+        <modExtensions>
+            <li Class="VEF.Things.ThingDefExtension">
+                <weaponCarryDrawOffsets>
+                    <north>
+                        <drawOffset>(0, 0, -0.2)</drawOffset>
+                    </north>
+                    <east>
+                        <drawOffset>(-0.1, 0, -0.2)</drawOffset>
+                    </east>
+                    <south>
+                        <angleOffset>-20</angleOffset>
+                        <drawOffset>(0, 0, -0.2)</drawOffset>
+                    </south>
+                    <west>
+                        <drawOffset>(0.1, 0, -0.2)</drawOffset>
+                    </west>
+                </weaponCarryDrawOffsets>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_AstartesRangedBase">
+        <defName>BEWH_AstartesPlasmaGun</defName>
+        <label>Astartes plasma gun</label>
+        <description>A plasma gun built for the hands of an Astartes, firing bolts of superheated plasma that burn through power armor and vehicle plating alike. In standard mode the bolts are stabilised for the safety of the user. Overcharged, the safety limiters are disengaged and each shot detonates in a violent burst.\n\nAvailable fire modes: Standard, Overcharged</description>
+        <graphicData>
+            <texPath>Things/Weapons/Astartes/BEWH_AstartesPlasmaGun</texPath>
+            <shaderType>Cutout</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.45</drawSize>
+        </graphicData>
+        <soundInteract>Interact_ChargeRifle</soundInteract>
+        <statBases>
+            <WorkToMake>45000</WorkToMake>
+            <Mass>6</Mass>
+            <AccuracyTouch>0.55</AccuracyTouch>
+            <AccuracyShort>0.75</AccuracyShort>
+            <AccuracyMedium>0.7</AccuracyMedium>
+            <AccuracyLong>0.5</AccuracyLong>
+            <RangedWeapon_Cooldown>1.8</RangedWeapon_Cooldown>
+        </statBases>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>12</Crafting>
+            </skillRequirements>
+            <researchPrerequisites>
+                <li>BEWH_MilitarumPlasma</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <Steel>40</Steel>
+            <Plasteel>60</Plasteel>
+            <ComponentSpacer>4</ComponentSpacer>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>BEWH_AstartesPlasmaShot</defaultProjectile>
+                <warmupTime>1.4</warmupTime>
+                <range>32</range>
+                <ticksBetweenBurstShots>12</ticksBetweenBurstShots>
+                <forcedMissRadius>0.1</forcedMissRadius>
+                <burstShotCount>2</burstShotCount>
+                <soundCast>BEWH_PlasmaGunSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+                <targetParams>
+                    <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.18</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.18</armorPenetration>
+            </li>
+        </tools>
+        <comps>
+            <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+            <li Class="Core40k.CompProperties_AmmoChanger">
+                <availableProjectiles>
+                    <li>BEWH_AstartesPlasmaShot</li>
+                    <li>BEWH_AstartesPlasmaShotOvercharged</li>
+                </availableProjectiles>
+            </li>
+        </comps>
+        <modExtensions>
+            <li Class="VEF.Things.ThingDefExtension">
+                <weaponCarryDrawOffsets>
+                    <north>
+                        <drawOffset>(0, 0, -0.2)</drawOffset>
+                    </north>
+                    <east>
+                        <drawOffset>(-0.1, 0, -0.2)</drawOffset>
+                    </east>
+                    <south>
+                        <angleOffset>-20</angleOffset>
+                        <drawOffset>(0, 0, -0.2)</drawOffset>
+                    </south>
+                    <west>
+                        <drawOffset>(0.1, 0, -0.2)</drawOffset>
+                    </west>
+                </weaponCarryDrawOffsets>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BEWH_AstartesRangedBase">
+        <defName>BEWH_AstartesMeltaGun</defName>
+        <label>Astartes melta gun</label>
+        <description>A melta gun scaled for an Astartes. It fires a short-ranged beam of sub-atomic heat that turns armor plate to slag and flesh to ash, making it the weapon of choice for Space Marines who must bring down tanks and monsters at close quarters.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Astartes/BEWH_AstartesMeltaGun</texPath>
+            <shaderType>Cutout</shaderType>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.2</drawSize>
+        </graphicData>
+        <soundInteract>Interact_ChargeRifle</soundInteract>
+        <statBases>
+            <WorkToMake>45000</WorkToMake>
+            <Mass>7</Mass>
+            <AccuracyTouch>0.85</AccuracyTouch>
+            <AccuracyShort>0.7</AccuracyShort>
+            <AccuracyMedium>0.35</AccuracyMedium>
+            <AccuracyLong>0.15</AccuracyLong>
+            <RangedWeapon_Cooldown>2</RangedWeapon_Cooldown>
+        </statBases>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>12</Crafting>
+            </skillRequirements>
+            <researchPrerequisites>
+                <li>BEWH_PromethiumAndMelta</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <Steel>40</Steel>
+            <Plasteel>65</Plasteel>
+            <ComponentSpacer>4</ComponentSpacer>
+        </costList>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>BEWH_AstartesMeltaBeam</defaultProjectile>
+                <warmupTime>1.8</warmupTime>
+                <range>18</range>
+                <burstShotCount>1</burstShotCount>
+                <soundCast>BEWH_MeltaGunSound</soundCast>
+                <soundCastTail>GunTail_Heavy</soundCastTail>
+                <muzzleFlashScale>12</muzzleFlashScale>
+                <targetParams>
+                    <canTargetLocations>true</canTargetLocations>
+                </targetParams>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.18</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>12</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.18</armorPenetration>
+            </li>
+        </tools>
+        <comps>
+            <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+        </comps>
+        <modExtensions>
+            <li Class="VEF.Things.ThingDefExtension">
+                <weaponCarryDrawOffsets>
+                    <north>
+                        <drawOffset>(0, 0, -0.2)</drawOffset>
+                    </north>
+                    <east>
+                        <drawOffset>(-0.1, 0, -0.2)</drawOffset>
+                    </east>
+                    <south>
+                        <angleOffset>-20</angleOffset>
+                        <drawOffset>(0, 0, -0.2)</drawOffset>
+                    </south>
+                    <west>
+                        <drawOffset>(0.1, 0, -0.2)</drawOffset>
+                    </west>
+                </weaponCarryDrawOffsets>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+</Defs>

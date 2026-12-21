@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_BoltPistolGodwyn</defName>
+        <label>Mk II bolt pistol</label>
+        <description>A compact bolt pistol finished in black, a sidearm carried by Astartes of every company.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_BoltPistolGodwyn</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_BoltPistolGodwyn</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.52,1.52)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesBoltPistol</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_HeavyBoltPistolAbsolvor</defName>
+        <label>Absolvor-pattern heavy bolt pistol</label>
+        <description>A heavy bolt pistol of the Absolvor pattern, firing the same rounds as a bolt rifle from a pistol frame.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_HeavyBoltPistolAbsolvor</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_HeavyBoltPistolAbsolvor</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.31,1.31)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesBoltPistol_Heavy</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_BoltRifleExecutor</defName>
+        <label>Executor-pattern heavy bolt rifle</label>
+        <description>An Executor-pattern heavy bolt rifle with an extended magazine and a gilded aquila on the receiver.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_BoltRifleExecutor</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_BoltRifleExecutor</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.52,1.52)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesBoltRifle_Heavy</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_HeavyBolterExecutor</defName>
+        <label>Executor-pattern heavy bolter</label>
+        <description>An Executor-pattern heavy bolter, built around a long barrel and a high-velocity feed for engagements at range.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_HeavyBolterExecutor</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_HeavyBolterExecutor</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.62,1.62)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesHeavyBolter</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_SniperRifleUltra</defName>
+        <label>Astartes sniper rifle</label>
+        <description>A long-barrelled sniper rifle with a suppressor and telescopic sight, used by Scouts and Eliminators to pick off officers and heavy weapon teams.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_SniperRifleUltra</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_SniperRifleUltra</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.85,1.85)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesBoltRifle_Sniper</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_AssaultCannonTerminator</defName>
+        <label>Terminator assault cannon</label>
+        <description>A rotary assault cannon of the kind mounted by Terminators, finished in black and brass.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_AssaultCannonTerminator</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_AssaultCannonTerminator</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.8,1.8)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesAssaultCannon</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PlasmaPistolRyza</defName>
+        <label>Ryza-pattern plasma pistol</label>
+        <description>A Ryza-pattern plasma pistol with a compact, sealed housing around its magnetic containment coils.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PlasmaPistolRyza</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PlasmaPistolRyza</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.52,1.52)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPlasmaPistol</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PlasmaIncineratorBelisarius</defName>
+        <label>Belisarius-pattern plasma incinerator</label>
+        <description>A Belisarius-pattern plasma incinerator, its dual containment chambers glowing blue through vents in the casing.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PlasmaIncineratorBelisarius</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PlasmaIncineratorBelisarius</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.5,1.5)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPlasmaIncinerator</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PowerFistAstartes</defName>
+        <label>Astartes power fist</label>
+        <description>A heavy black power fist wreathed in a disruption field, strong enough to tear through tank armor.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PowerFistAstartes</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PowerFistAstartes</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.77,1.77)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPowerFist</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PowerFistTerminator</defName>
+        <label>Terminator power fist</label>
+        <description>A Terminator's power fist, its back plate marked with a gilded emblem.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PowerFistTerminator</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PowerFistTerminator</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.77,1.77)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPowerFist</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ThunderHammerStormlord</defName>
+        <label>Astartes thunder hammer</label>
+        <description>A thunder hammer with a long, leather-bound haft and a head that unleashes a thunderous blast of energy on impact.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_ThunderHammerStormlord</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_ThunderHammerStormlord</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.76,1.76)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesThunderhammer</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ThunderHammerTerminator</defName>
+        <label>Terminator thunder hammer</label>
+        <description>A shorter-hafted thunder hammer, made to be wielded in one hand by a Terminator alongside a storm shield.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_ThunderHammerTerminator</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_ThunderHammerTerminator</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(2.13,2.13)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesThunderhammer</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_CombatKnifeAstartes</defName>
+        <label>Astartes combat knife</label>
+        <description>A long, plain-bladed combat knife scaled for an Astartes.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_CombatKnifeAstartes</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_CombatKnifeAstartes</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.05,1.05)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesKnife</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+</Defs>

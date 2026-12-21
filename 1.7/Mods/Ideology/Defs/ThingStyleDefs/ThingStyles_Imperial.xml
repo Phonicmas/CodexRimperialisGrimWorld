@@ -181,6 +181,7 @@
         <graphicData>
             <texPath>Things/Buildings/Furniture/WallLamp/WallLampCommon</texPath>
             <graphicClass>Graphic_Multi</graphicClass>
+            <ignoreThingDrawColor>true</ignoreThingDrawColor>
             <drawOffsetNorth>(0,0,0.9)</drawOffsetNorth>
             <drawOffsetSouth>(0,0,-0.9)</drawOffsetSouth>
             <drawOffsetWest>(-0.9,0,0)</drawOffsetWest>

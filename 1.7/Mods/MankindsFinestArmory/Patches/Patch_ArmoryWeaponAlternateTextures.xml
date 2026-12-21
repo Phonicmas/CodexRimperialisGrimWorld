@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lets Armory weapons take Codex's alternate forms. -->
+<Patch>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="BEWH_AstartesAssaultCannon" or defName="BEWH_AstartesBoltPistol" or defName="BEWH_AstartesBoltPistol_Heavy" or defName="BEWH_AstartesBoltRifle_Heavy" or defName="BEWH_AstartesBoltRifle_Sniper" or defName="BEWH_AstartesHeavyBolter" or defName="BEWH_AstartesKnife" or defName="BEWH_AstartesPlasmaIncinerator" or defName="BEWH_AstartesPlasmaPistol" or defName="BEWH_AstartesPowerFist" or defName="BEWH_AstartesThunderhammer"]/comps</xpath>
+        <value>
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+        </value>
+    </Operation>
+
+</Patch>

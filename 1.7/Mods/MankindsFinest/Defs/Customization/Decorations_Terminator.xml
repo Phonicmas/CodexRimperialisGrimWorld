@@ -64,7 +64,8 @@
         </appliesTo>
         <drawData>
             <dataSouth>
-                <layer>86</layer>
+                <!-- Below the shoulder drapes (82) -->
+                <layer>81</layer>
             </dataSouth>
         </drawData>
         <shaderType>Cutout</shaderType>

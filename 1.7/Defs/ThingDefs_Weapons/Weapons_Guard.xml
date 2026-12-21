@@ -183,6 +183,7 @@
         </tools>
         <comps>
             <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
         </comps>
     </ThingDef>
     <ThingDef ParentName="BEWH_MilitarumRangedBase">
@@ -350,6 +351,81 @@
         </comps>
     </ThingDef>
     <ThingDef ParentName="BEWH_MilitarumRangedBase">
+        <defName>BEWH_LascarbineAccatran</defName>
+        <label>Accatran lascarbine</label>
+        <description>An Accatran Mk IV-pattern lascarbine. Shorter and lighter than a full lasgun, it trades range for a faster rate of fire and is favored by drop troops, scouts and vehicle crews.\n\nThe Elysian Drop Troops carry the Accatran into battle by grav-chute, where a weapon that will not snag on the way down is worth more than a few extra yards of reach.</description>
+        <graphicData>
+            <texPath>Things/Weapons/Guard/BEWH_LascarbineAccatranMkIV</texPath>
+            <shaderType>Cutout</shaderType>
+            <drawSize>1.05</drawSize>
+        </graphicData>
+        <soundInteract>Interact_ChargeRifle</soundInteract>
+        <statBases>
+            <WorkToMake>6500</WorkToMake>
+            <Mass>2.8</Mass>
+            <AccuracyTouch>0.7</AccuracyTouch>
+            <AccuracyShort>0.8</AccuracyShort>
+            <AccuracyMedium>0.65</AccuracyMedium>
+            <AccuracyLong>0.45</AccuracyLong>
+            <RangedWeapon_Cooldown>0.9</RangedWeapon_Cooldown>
+            <MarketValue>380</MarketValue>
+        </statBases>
+        <recipeMaker>
+            <skillRequirements>
+                <Crafting>5</Crafting>
+            </skillRequirements>
+            <researchPrerequisites Inherit="False">
+                <li>BEWH_LasRefinement</li>
+            </researchPrerequisites>
+        </recipeMaker>
+        <costList>
+            <Steel>50</Steel>
+            <ComponentIndustrial>3</ComponentIndustrial>
+        </costList>
+        <weaponTags>
+            <li>BEWH_MilitarumLascarbine</li>
+        </weaponTags>
+        <verbs>
+            <li>
+                <verbClass>Verb_Shoot</verbClass>
+                <hasStandardCommand>true</hasStandardCommand>
+                <defaultProjectile>BEWH_LascarbineBolt</defaultProjectile>
+                <warmupTime>0.6</warmupTime>
+                <range>24</range>
+                <ticksBetweenBurstShots>8</ticksBetweenBurstShots>
+                <burstShotCount>2</burstShotCount>
+                <soundCast>BEWH_LasgunSound</soundCast>
+                <soundCastTail>GunTail_Medium</soundCastTail>
+                <muzzleFlashScale>10</muzzleFlashScale>
+            </li>
+        </verbs>
+        <tools>
+            <li>
+                <label>stock</label>
+                <capacities>
+                    <li>Blunt</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+            <li>
+                <label>barrel</label>
+                <capacities>
+                    <li>Blunt</li>
+                    <li>Poke</li>
+                </capacities>
+                <power>9</power>
+                <cooldownTime>2</cooldownTime>
+                <armorPenetration>0.13</armorPenetration>
+            </li>
+        </tools>
+        <comps>
+            <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+        </comps>
+    </ThingDef>
+    <ThingDef ParentName="BEWH_MilitarumRangedBase">
         <defName>BEWH_LonglasCadian</defName>
         <label>Cadian long-las</label>
         <description>A variant of the lasgun built for long-range combat, formally known as the "Sniper Variant Lasgun". Long-las power packs are more expensive than a standard power pack, but the lasbolts they power are far more potent.\n\nRatlings, an abhuman subspecies, are generally not employed often by the Astra Militarum due to their lower strength and hedonistic attitude. However, their short stature makes them excellent snipers and infiltrators.</description>
@@ -429,6 +505,7 @@
                 <defaultPrimaryColor>(0.26,0.36,0.26)</defaultPrimaryColor>
             </li>
             <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
         </comps>
     </ThingDef>
     <ThingDef ParentName="BEWH_MilitarumRangedBase">
@@ -680,6 +757,7 @@
                 <defaultPrimaryColor>(0.26,0.36,0.26)</defaultPrimaryColor>
             </li>
             <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
         </comps>
     </ThingDef>
     <ThingDef ParentName="BEWH_MilitarumRangedBase">
@@ -863,6 +941,7 @@
                 <defaultPrimaryColor>(0.26,0.36,0.26)</defaultPrimaryColor>
             </li>
             <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
             <li Class="Core40k.CompProperties_AmmoChanger">
                 <availableProjectiles>
                     <li>BEWH_MilitarumPlasmaShot</li>
@@ -932,6 +1011,7 @@
         </tools>
         <comps>
             <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
         </comps>
     </ThingDef>
     <ThingDef ParentName="BEWH_MilitarumMeleeBase">
@@ -1689,6 +1769,7 @@
                 <defaultPrimaryColor>(0.26,0.36,0.26)</defaultPrimaryColor>
             </li>
             <li Class="Core40k.CompProperties_WeaponDecoration" />
+            <li Class="Core40k.CompProperties_AlternateTexture" />
         </comps>
     </ThingDef>
 </Defs>

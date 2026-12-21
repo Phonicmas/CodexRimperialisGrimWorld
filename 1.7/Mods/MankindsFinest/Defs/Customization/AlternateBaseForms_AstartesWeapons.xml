@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_AstartesShotgunDeathwatch</defName>
+        <label>Deathwatch shotgun</label>
+        <description>A shotgun in the black and silver of the Deathwatch, the Ordo Xenos' chamber militant. Its drum magazine holds a mix of specialist shells for hunting the alien.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_AstartesShotgunDeathwatch</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_AstartesShotgunDeathwatch</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.26,1.26)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesShotgun</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_BolterGodwyn</defName>
+        <label>Godwyn-pattern boltgun</label>
+        <description>The Mk Vb Godwyn-pattern boltgun, gilded with the Imperial aquila. The most common bolter in the armouries of the Adeptus Astartes for millennia.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_BolterGodwyn</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_BolterGodwyn</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.27,1.27)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesBolter</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ChainswordAstartes</defName>
+        <label>Astartes chainsword</label>
+        <description>A standard-issue Astartes chainsword with a long, heavy blade and monomolecular teeth.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_ChainswordAstartes</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_ChainswordAstartes</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.59,1.59)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesChainsword</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_ChainswordRelic</defName>
+        <label>relic chainsword</label>
+        <description>An ancient chainsword decorated in gold and lapis, passed down through generations of battle-brothers. Its machine spirit is said to hunger for battle.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_ChainswordRelic</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_ChainswordRelic</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.52,1.52)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesChainsword</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PowerSwordAstartes</defName>
+        <label>Astartes power sword</label>
+        <description>A power sword with a cruciform hilt, its blade sheathed in a crackling disruption field.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PowerSwordAstartes</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PowerSwordAstartes</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.58,1.58)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPowerSword</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PowerSwordRelic</defName>
+        <label>relic power sword</label>
+        <description>A relic blade whose disruption field burns a brilliant blue. Such swords are carried by veteran sergeants and captains as a mark of honor.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PowerSwordRelic</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PowerSwordRelic</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.59,1.59)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPowerSword</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+    <Core40k.AlternateBaseFormDef>
+        <defName>BEWH_PowerSwordTerminator</defName>
+        <label>Terminator power sword</label>
+        <description>A broad power sword of the kind wielded by Terminators, its crossguard set with a gilded skull.</description>
+        <iconPath>Things/Weapons/Astartes/BEWH_PowerSwordTerminator</iconPath>
+        <drawnTextureIconPath>Things/Weapons/Astartes/BEWH_PowerSwordTerminator</drawnTextureIconPath>
+        <sortOrder>1</sortOrder>
+        <colorAmount>0</colorAmount>
+        <newDrawSize>(1.14,1.14)</newDrawSize>
+        <appliesTo>
+            <li>BEWH_AstartesPowerSword</li>
+        </appliesTo>
+    </Core40k.AlternateBaseFormDef>
+
+</Defs>

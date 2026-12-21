@@ -88,7 +88,7 @@
     <ResearchProjectDef>
         <defName>BEWH_LasRefinement</defName>
         <label>Las-weapon refinement</label>
-        <description>Refine the humble lasgun into marksman and hot-shot patterns. Unlocks the long-las and hellguns.</description>
+        <description>Refine the humble lasgun into carbine, marksman and hot-shot patterns. Unlocks the lascarbine, the long-las and hellguns.</description>
         <techLevel>Spacer</techLevel>
         <tab>BEWH_CodexRimperialisTab</tab>
         <baseCost>2000</baseCost>
@@ -461,5 +461,34 @@
         </requiredResearchFacilities>
         <researchViewX>9</researchViewX>
         <researchViewY>2</researchViewY>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef>
+        <defName>BEWH_MilitarumFortifications</defName>
+        <label>Militarum fortifications</label>
+        <description>Learn the field fortifications of the Astra Militarum, from the endless trench lines of Krieg to the barricades thrown up around every forward position. Unlocks trenches and trench barricades.</description>
+        <techLevel>Industrial</techLevel>
+        <tab>BEWH_CodexRimperialisTab</tab>
+        <baseCost>600</baseCost>
+        <prerequisites>
+            <li>BEWH_ImperialMasonry</li>
+        </prerequisites>
+        <researchViewX>2</researchViewX>
+        <researchViewY>1</researchViewY>
+    </ResearchProjectDef>
+
+    <ResearchProjectDef>
+        <defName>BEWH_MilitarumEmplacements</defName>
+        <label>Militarum emplacements</label>
+        <description>Learn to build the heavy weapon emplacements of the Astra Militarum. Unlocks mannable heavy bolter, autocannon and lascannon emplacements, and the automated Tarantula sentry guns.</description>
+        <techLevel>Industrial</techLevel>
+        <tab>BEWH_CodexRimperialisTab</tab>
+        <baseCost>2500</baseCost>
+        <prerequisites>
+            <li>BEWH_MilitarumArmoury</li>
+            <li>HeavyTurrets</li>
+        </prerequisites>
+        <researchViewX>6</researchViewX>
+        <researchViewY>1</researchViewY>
     </ResearchProjectDef>
 </Defs>

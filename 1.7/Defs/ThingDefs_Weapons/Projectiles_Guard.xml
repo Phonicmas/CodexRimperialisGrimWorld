@@ -30,6 +30,22 @@
         </projectile>
     </ThingDef>
     <ThingDef ParentName="BaseBullet">
+        <defName>BEWH_LascarbineBolt</defName>
+        <label>lasbolt</label>
+        <graphicData>
+            <texPath>Things/Projectiles/Custodes/Las_Bolt</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <drawSize>1.8</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>BEWH_Lasbolt</damageDef>
+            <damageAmountBase>13</damageAmountBase>
+            <armorPenetrationBase>0.25</armorPenetrationBase>
+            <stoppingPower>0.5</stoppingPower>
+            <speed>200</speed>
+        </projectile>
+    </ThingDef>
+    <ThingDef ParentName="BaseBullet">
         <defName>BEWH_LaspistolBolt</defName>
         <label>lasbolt</label>
         <graphicData>

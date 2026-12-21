@@ -196,8 +196,9 @@
                 <li>
                     <key>BEWH_TerminatorArmor</key>
                     <value>
-                        <dataNorth><offset>(0, 0, 0.009)</offset><scale>1.06</scale></dataNorth>
-                        <dataSouth><offset>(0, 0, 0.014)</offset><scale>1.06</scale></dataSouth>
+                        <!-- North/south: both shoulders share one offset, so only scale can push the icons outward -->
+                        <dataNorth><scale>1.17</scale></dataNorth>
+                        <dataSouth><scale>1.17</scale></dataSouth>
                         <dataEast><offset>(-0.26, 0, -0.083)</offset><scale>1.1</scale></dataEast>
                         <dataWest><offset>(0.26, 0, -0.075)</offset><scale>1.1</scale></dataWest>
                     </value>
@@ -206,10 +207,10 @@
                 <li>
                     <key>BEWH_ScoutArmor</key>
                     <value>
-                        <dataNorth><offset>(0.035, 0, -0.12)</offset><scale>0.9</scale></dataNorth>
-                        <dataSouth><offset>(-0.035, 0, -0.12)</offset><scale>0.9</scale></dataSouth>
+                        <dataNorth><offset>(0, 0, -0.12)</offset><scale>0.9</scale></dataNorth>
+                        <dataSouth><offset>(0, 0, -0.12)</offset><scale>0.9</scale></dataSouth>
                         <dataEast><offset>(-0.035, 0, -0.12)</offset><scale>0.9</scale></dataEast>
-                        <dataWest><scale>0.9</scale></dataWest>
+                        <dataWest><offset>(0.035, 0, -0.12)</offset><scale>0.9</scale></dataWest>
                     </value>
                 </li>
             </apparelSpecificDrawData>

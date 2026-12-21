@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Lets Mankind's Finest weapons take Codex's alternate forms. -->
+<Patch>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="BEWH_AstartesBolter" or defName="BEWH_AstartesChainsword" or defName="BEWH_AstartesPowerSword"]/comps</xpath>
+        <value>
+            <li Class="Core40k.CompProperties_AlternateTexture" />
+        </value>
+    </Operation>
+
+</Patch>

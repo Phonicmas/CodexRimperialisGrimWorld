@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>BEWH_AstartesShotgunShell</defName>
+        <label>shotgun pellet</label>
+        <graphicData>
+            <texPath>Things/Projectile/Bullet_Shotgun</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+        </graphicData>
+        <projectile>
+            <damageDef>Bullet</damageDef>
+            <damageAmountBase>9</damageAmountBase>
+            <stoppingPower>0.6</stoppingPower>
+            <armorPenetrationBase>0.22</armorPenetrationBase>
+            <speed>60</speed>
+        </projectile>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>BEWH_AstartesPlasmaShot</defName>
+        <label>plasma shot</label>
+        <description>Standard mode: a stabilised bolt of superheated plasma. Safe to fire, and a serious threat to armored targets.</description>
+        <thingClass>Projectile_Explosive</thingClass>
+        <uiIconPath>UI/BEWH_Icon_ModeDefault</uiIconPath>
+        <graphicData>
+            <texPath>Things/Projectiles/Custodes/Plasma_Projectile</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1.1</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>BEWH_MilitarumPlasmaBurn</damageDef>
+            <damageAmountBase>30</damageAmountBase>
+            <stoppingPower>1.2</stoppingPower>
+            <armorPenetrationBase>0.55</armorPenetrationBase>
+            <explosionRadius>0.25</explosionRadius>
+            <speed>65</speed>
+            <explosionEffect>BEWH_PlasmaImpact</explosionEffect>
+        </projectile>
+        <modExtensions>
+            <li Class="Core40k.DefModExtension_AmmoChanger" />
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet">
+        <defName>BEWH_AstartesPlasmaShotOvercharged</defName>
+        <label>overcharged plasma shot</label>
+        <description>Overcharge mode: safety limiters disengaged. The coils take longer to charge and the effective range drops, but the bolt detonates in a violent burst of plasma.</description>
+        <thingClass>Projectile_Explosive</thingClass>
+        <uiIconPath>UI/BEWH_Icon_ModeCharged</uiIconPath>
+        <graphicData>
+            <texPath>Things/Projectiles/Custodes/Plasma_Projectile</texPath>
+            <graphicClass>Graphic_Single</graphicClass>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1.5</drawSize>
+        </graphicData>
+        <projectile>
+            <damageDef>BEWH_MilitarumPlasmaBurn</damageDef>
+            <damageAmountBase>50</damageAmountBase>
+            <stoppingPower>1.6</stoppingPower>
+            <armorPenetrationBase>0.8</armorPenetrationBase>
+            <explosionRadius>1.6</explosionRadius>
+            <speed>55</speed>
+            <explosionEffect>BEWH_PlasmaImpact</explosionEffect>
+        </projectile>
+        <modExtensions>
+            <li Class="Core40k.DefModExtension_AmmoChanger">
+                <effectiveRange>26</effectiveRange>
+                <warmupTime>3.0</warmupTime>
+                <shotsPerBurst>1</shotsPerBurst>
+                <statFactors>
+                    <RangedWeapon_Cooldown>1.4</RangedWeapon_Cooldown>
+                </statFactors>
+            </li>
+        </modExtensions>
+    </ThingDef>
+
+    <ThingDef ParentName="BaseBullet" Class="VEF.Weapons.LaserBeamDef">
+        <defName>BEWH_AstartesMeltaBeam</defName>
+        <label>melta beam</label>
+        <thingClass>VEF.Weapons.LaserBeam</thingClass>
+        <drawOffscreen>true</drawOffscreen>
+        <beamGraphic>BEWH_GrimBeamGraphic</beamGraphic>
+        <graphicData>
+            <graphicClass>Graphic_Single</graphicClass>
+            <texPath>Things/Projectiles/Guard/Melta_Projectile</texPath>
+            <shaderType>TransparentPostLight</shaderType>
+            <drawSize>1.8</drawSize>
+        </graphicData>
+        <explosionEffect>BEWH_GrimLaserImpact</explosionEffect>
+        <hitLivingEffect>BEWH_GrimLaserLivingImpact</hitLivingEffect>
+        <projectile>
+            <damageDef>Vaporize</damageDef>
+            <damageAmountBase>42</damageAmountBase>
+            <armorPenetrationBase>0.95</armorPenetrationBase>
+            <stoppingPower>2.5</stoppingPower>
+            <speed>1000</speed>
+        </projectile>
+        <seam>0</seam>
+        <textures>
+            <li>Things/Projectiles/Guard/Melta_Projectile</li>
+        </textures>
+        <causefireChance>0.1</causefireChance>
+    </ThingDef>
+
+</Defs>
