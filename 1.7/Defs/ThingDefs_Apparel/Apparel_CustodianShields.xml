@@ -24,6 +24,8 @@
             <useDeflectMetalEffect>true</useDeflectMetalEffect>
             <bodyPartGroups>
                 <li>Arms</li>
+                <!-- A replaced arm removes every Arms part; Shoulders keeps the shield wearable. -->
+                <li>Shoulders</li>
             </bodyPartGroups>
             <layers>
                 <li>BEWH_Shield</li>

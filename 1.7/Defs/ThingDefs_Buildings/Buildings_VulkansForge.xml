@@ -62,8 +62,6 @@
         </comps>
         <building>
             <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
-            <workTableRoomRole>Workshop</workTableRoomRole>
-            <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
         </building>
         <constructEffect>ConstructMetal</constructEffect>
         <designationHotKey>Misc7</designationHotKey>
